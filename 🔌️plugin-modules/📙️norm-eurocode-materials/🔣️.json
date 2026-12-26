@@ -3915,10 +3915,22 @@
             "componentKind": "norm",
             "dimension": "data",
             "exportFormats": [],
-            "exportStdioKinds": [],
+            "exportStdioKinds": [
+              "stdio.csv",
+              "stdio.docx",
+              "stdio.json",
+              "stdio.pdf",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "id": "computation.norm.en1995",
             "importFormats": [],
-            "importStdioKinds": [],
+            "importStdioKinds": [
+              "stdio.csv",
+              "stdio.json",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "label": {
               "native": {
                 "de": "EN 1995",
@@ -8401,51 +8413,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -8637,51 +8604,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -9627,51 +9549,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -14461,51 +14338,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -14697,51 +14529,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -15687,51 +15474,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -19915,10 +19657,22 @@
             "componentKind": "norm",
             "dimension": "data",
             "exportFormats": [],
-            "exportStdioKinds": [],
+            "exportStdioKinds": [
+              "stdio.csv",
+              "stdio.docx",
+              "stdio.json",
+              "stdio.pdf",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "id": "computation.norm.en1996",
             "importFormats": [],
-            "importStdioKinds": [],
+            "importStdioKinds": [
+              "stdio.csv",
+              "stdio.json",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "label": {
               "native": {
                 "de": "EN 1996",
@@ -24387,51 +24141,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -24623,51 +24332,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -25613,51 +25277,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -30447,51 +30066,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -30683,51 +30257,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -31673,51 +31202,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -35901,10 +35385,22 @@
             "componentKind": "norm",
             "dimension": "data",
             "exportFormats": [],
-            "exportStdioKinds": [],
+            "exportStdioKinds": [
+              "stdio.csv",
+              "stdio.docx",
+              "stdio.json",
+              "stdio.pdf",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "id": "computation.norm.en1999",
             "importFormats": [],
-            "importStdioKinds": [],
+            "importStdioKinds": [
+              "stdio.csv",
+              "stdio.json",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "label": {
               "native": {
                 "de": "EN 1999",
@@ -40299,51 +39795,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -40535,51 +39986,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -41525,51 +40931,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -46290,51 +45651,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -46526,51 +45842,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -47550,51 +46821,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.handle.escape.normal",
                 "inPalette": true,
                 "kind": "view",
@@ -48465,7 +47691,7 @@
         }
       },
       {
-        "artifactJson": "semio norm.en1995.dsl v1\nannex=de uls-equation=eq610 reliability-class=rc2\nmembers [id:TEXT label-en:TEXT label-de:TEXT role:ENUM strength-class:ENUM service-class:UINT support:ENUM b-m:QTY h-m:QTY span-m:QTY support-length-m:QTY bearing-length-m:QTY buckling-length-y-m:QTY buckling-length-z-m:QTY lateral-restraint-spacing-m:QTY notch-depth-m:QTY notch-distance-m:QTY mass-kg-per-m:NUM mass-kg-per-m2:NUM damping-xi:NUM fire-duration-s:QTY bridge-n-obs:NUM bridge-t-l-years:NUM bridge-beta:NUM bridge-a:NUM bridge-b:NUM bridge-crowd-per-m2:NUM bridge-deck-width-m:QTY actions:TABLE] {\n  beam-B1 \"Main glulam floor beam B1\" \"Hauptträger BSH Decke B1\" floor gl28h 1 simply-supported 0.2m 0.4m 5m 0.15m 0.15m 5m 1.5m 1.5m 0m 0m 120 450 0.04 0s 0 0 0 0 0 0 0m [ {id=g kind=permanent category=not-imposed load-duration=permanent q-line-n-per-m=2500N/m f-point-n=0N m-k-nm=0N*m v-k-n=0N n-k-n=0N n-t-k-n=0N f-c90-k-n=0N} {id=q kind=imposed category=a load-duration=medium q-line-n-per-m=3000N/m f-point-n=0N m-k-nm=0N*m v-k-n=0N n-k-n=0N n-t-k-n=0N f-c90-k-n=0N} ]\n}\nconnections [id:TEXT label-en:TEXT label-de:TEXT fastener-type:ENUM strength-class:ENUM service-class:UINT diameter-m:QTY number:UINT rows:UINT spacing-m:QTY edge-distance-m:QTY end-distance-m:QTY t1-m:QTY t2-m:QTY steel-plate:BOOL steel-plate-thickness-m:QTY shear-planes:UINT f-u-k:QTY load-direction:ENUM load-angle-rad:NUM actions:TABLE] {\n  conn-C1 \"Bolt group at support\" \"Schraubverbund am Auflager\" bolt gl28h 1 0.012m 8 2 0.09m 0.048m 0.096m 0.2m 0.2m false 0m 1 400000000Pa not-entered 0 [ {id=g kind=permanent category=not-imposed load-duration=permanent f-k-n=8000N} {id=q kind=imposed category=a load-duration=medium f-k-n=10000N} ]\n}\ncases [id:TEXT label-en:TEXT label-de:TEXT entry-id:TEXT numbers:TABLE texts:TABLE] {\n  case-t-01 \"Strength class properties\" Festigkeitsklassen-Kennwerte T-01 [ ] [ {id=class value=GL24h} ]\n  case-t-02 \"Modification factor k_mod\" \"Modifikationsbeiwert k_mod\" T-02 [ {id=kmod_2 value=0.8} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} ]\n  case-t-03 \"Partial factor γ_M\" \"Teilsicherheitsbeiwert γ_M\" T-03 [ ] [ {id=material value=glulam} {id=situation value=persistent} ]\n  case-t-04 \"Deformation factor k_def\" \"Verformungsbeiwert k_def\" T-04 [ {id=psi_2 value=0.3} {id=sc value=1} {id=u_inst_g value=6} {id=u_inst_q value=4} ] [ {id=material value=glulam} ]\n  case-t-05 \"Size factor k_h\" \"Größenbeiwert k_h\" T-05 [ {id=h value=400} {id=length value=3000} {id=volume value=400000000} ] [ {id=class value=GL24h} ]\n  case-t-06 \"Design strengths\" Bemessungsfestigkeiten T-06 [ {id=h value=400} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-10 \"Tension parallel to grain\" \"Zug parallel zur Faser\" T-10 [ {id=area_net value=80000} {id=b value=200} {id=h value=400} {id=n_t value=150000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-11 \"Tension perpendicular to grain\" \"Zug quer zur Faser\" T-11 [ {id=sc value=1} {id=sigma_t_90 value=0.3} {id=volume value=10000000} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-12 \"Compression parallel to grain\" \"Druck parallel zur Faser\" T-12 [ {id=b value=200} {id=h value=400} {id=n_c value=400000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-13 \"Compression perpendicular to grain\" \"Druck quer zur Faser\" T-13 [ {id=a_left value=1000} {id=a_right value=1000} {id=b value=100} {id=f_c90 value=20000} {id=h value=400} {id=l value=100} {id=l1 value=1000} {id=sc value=1} ] [ {id=class value=C24} {id=duration value=medium} {id=situation value=persistent} {id=support value=discrete} ]\n  case-t-14 Bending Biegung T-14 [ {id=b value=120} {id=h value=240} {id=m_y value=9000000} {id=m_z value=1000000} {id=sc value=1} ] [ {id=class value=C24} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-15 Shear Schub T-15 [ {id=a_support value=1000} {id=b value=200} {id=h value=400} {id=sc value=1} {id=v value=40000} {id=v_point value=40000} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-16 Torsion Torsion T-16 [ {id=b value=200} {id=h value=400} {id=m_t value=3000000} {id=sc value=1} {id=tau_v value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=shape value=rect} {id=situation value=persistent} ]\n  case-t-17 \"Axial force and bending combined\" \"Normalkraft und Biegung kombiniert\" T-17 [ {id=b value=200} {id=h value=400} {id=m_y value=40000000} {id=m_z value=4000000} {id=n_c value=100000} {id=n_t value=80000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-18 \"Net sections, notches and holes\" \"Nettoquerschnitte, Ausklinkungen und Löcher\" T-18 [ {id=b value=200} {id=h value=400} {id=hole_count value=2} {id=hole_d value=18} {id=n_t value=150000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-50 \"System strength\" Systemfestigkeit T-50 [ {id=b value=200} {id=distributing value=1} {id=h value=400} {id=m_y value=50000000} {id=n_members value=5} {id=sc value=1} {id=spacing_m value=0.6} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-20 \"Column buckling\" \"Knicken von Stäben\" T-20 [ {id=b value=100} {id=h value=100} {id=lef_y value=3000} {id=lef_z value=3000} {id=m_y value=0} {id=m_z value=0} {id=n_c value=30000} {id=sc value=1} ] [ {id=class value=C24} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-21 \"Compression with bending, governing axis\" \"Druck mit Biegung, maßgebende Achse\" T-21 [ {id=b value=200} {id=h value=400} {id=lef_y value=3000} {id=lef_z value=3000} {id=m_y value=40000000} {id=m_z value=4000000} {id=n_c value=100000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-22 \"Lateral-torsional buckling\" Biegedrillknicken T-22 [ {id=b value=120} {id=h value=400} {id=l value=5000} {id=lef value=4500} {id=m_y value=30000000} {id=restrained value=0} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=load_case value=udl_ss} {id=load_pos value=centroid} {id=situation value=persistent} ]\n  case-t-23 \"Biaxial stability interaction\" \"Zweiachsige Stabilitätsinteraktion\" T-23 [ {id=b value=200} {id=h value=400} {id=l value=5000} {id=lef_y value=3000} {id=lef_z value=3000} {id=m_y value=40000000} {id=m_z value=4000000} {id=n_c value=100000} {id=restrained value=0} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=load_case value=udl} {id=load_pos value=centroid} {id=situation value=persistent} ]\n  case-t-24 \"Second-order analysis with bow imperfection\" \"Berechnung nach Theorie II. Ordnung mit Vorkrümmung\" T-24 [ {id=b value=200} {id=h value=400} {id=lef_y value=4000} {id=m_y value=15000000} {id=n_c value=100000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-30 \"Single tapered beam\" \"Einfach geneigter Träger\" T-30 [ {id=alpha_deg value=6} {id=b value=140} {id=h value=500} {id=l value=6000} {id=m_d value=60000000} {id=point_share value=0} {id=sc value=1} ] [ {id=class value=GL28h} {id=duration value=medium} {id=load_case value=udl_ss} {id=side value=compression} {id=situation value=persistent} ]\n  case-t-31 \"Double tapered, curved and pitched cambered beam\" \"Satteldach-, gekrümmter und gekrümmter Satteldachträger\" T-31 [ {id=alpha_ap_deg value=10} {id=b value=160} {id=h_ap value=900} {id=m_ap value=120000000} {id=r_in value=12000} {id=sc value=1} {id=t_lam value=33} ] [ {id=class value=GL28h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-32 \"Tension perpendicular at apex\" \"Querzug im Firstbereich\" T-32 [ {id=alpha_ap_deg value=10} {id=b value=200} {id=h_ap value=900} {id=m_ap value=120000000} {id=p_d value=15} {id=r_in value=12000} {id=sc value=1} {id=tau_d value=0.8} {id=v_beam value=500000000} ] [ {id=class value=GL24h} {id=duration value=medium} {id=shape value=double_tapered} {id=situation value=persistent} ]\n  case-t-33 \"Reinforced apex zone\" \"Verstärkter Firstbereich\" T-33 [ {id=alpha_ap_deg value=0} {id=b value=200} {id=gamma_m_conn value=1.3} {id=h_ap value=900} {id=m_ap value=120000000} {id=n_rods value=2} {id=r_ax_k value=40000} {id=r_in value=12000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-45 \"Notch at support\" \"Ausklinkung am Auflager\" T-45 [ {id=b value=120} {id=h value=240} {id=h_ef value=180} {id=incl value=0} {id=sc value=1} {id=v_d value=20000} {id=x value=30} ] [ {id=class value=C24} {id=duration value=medium} {id=side value=support} {id=situation value=persistent} ]\n  case-t-46 \"Reinforced notch\" \"Verstärkte Ausklinkung\" T-46 [ {id=gamma_m_conn value=1.3} {id=h value=400} {id=h_ef value=300} {id=n_rods value=2} {id=r_ax_k value=40000} {id=sc value=1} {id=v_d value=40000} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-60 \"Instantaneous deflection\" Anfangsdurchbiegung T-60 [ {id=b value=200} {id=h value=400} {id=h_a value=400} {id=h_b value=400} {id=l value=5000} {id=limit_divisor value=300} {id=load_g value=1.5} {id=load_q value=2} ] [ {id=class value=GL24h} {id=load_case value=udl_ss} ]\n  case-t-61 \"Final and net final deflection\" \"Enddurchbiegung und Netto-Enddurchbiegung\" T-61 [ {id=b value=200} {id=h value=400} {id=l value=5000} {id=limit_fin_divisor value=150} {id=limit_net_divisor value=200} {id=load_g value=1.5} {id=load_q value=2} {id=psi_2 value=0.3} {id=sc value=1} {id=w_c value=0} {id=w_q2 value=0} ] [ {id=class value=GL24h} {id=load_case value=udl_ss} ]\n  case-t-62 \"Slip contribution\" \"Nachgiebigkeit der Verbindung\" T-62 [ {id=a1 value=4800} {id=a2 value=9600} {id=a3 value=4800} {id=e1 value=11000} {id=e2 value=11000} {id=e3 value=11000} {id=h1 value=60} {id=h2 value=160} {id=h3 value=60} {id=i1 value=640000} {id=i2 value=5120000} {id=i3 value=640000} {id=k_ser value=2000} {id=l value=5000} {id=limit_divisor value=300} {id=load_g value=1.5} {id=s1 value=100} {id=s3 value=100} ] [ ]\n  case-t-63 \"Floor vibration frequency\" \"Eigenfrequenz der Decke\" T-63 [ {id=ei_l value=12500000} {id=mass_kg_m2 value=150} {id=span_m value=4.5} ] [ ]\n  case-t-64 \"Unit point load deflection\" \"Verformung unter Einheitslast\" T-64 [ {id=a_mm_per_kn value=1.8} {id=ei_b value=1000000} {id=ei_l value=12500000} {id=force_n value=1000} {id=span_m value=4.5} {id=width_m value=4} ] [ ]\n  case-t-65 \"Unit impulse velocity response\" Einheitsimpuls-Geschwindigkeitsantwort T-65 [ {id=b_vel value=100} {id=ei_b value=1000000} {id=ei_l value=12500000} {id=mass_kg_m2 value=150} {id=span_m value=4.5} {id=width_m value=4} {id=zeta value=0.02} ] [ ]\n  case-t-70 \"Embedment strength and yield moment\" \"Lochleibungsfestigkeit und Fließmoment\" T-70 [ {id=alpha_deg value=0} {id=d value=12} {id=f_u value=400} ] [ {id=class value=C24} {id=kind value=nail} {id=panel value=timber} {id=wood value=softwood} ]\n  case-t-71 \"Timber-to-timber single shear (EYM)\" \"Holz-Holz einschnittig (Johansen)\" T-71 [ {id=alpha1_deg value=0} {id=alpha2_deg value=0} {id=d value=12} {id=f_ax_rk value=0} {id=f_u value=400} {id=n_ef value=1} {id=sc value=1} {id=t1 value=60} {id=t2 value=60} ] [ {id=class value=C24} {id=class_2 value=GL24h} {id=duration value=medium} {id=kind value=nail} {id=panel value=timber} {id=panel_2 value=timber} {id=wood value=softwood} ]\n  case-t-72 \"Timber-to-timber double shear (EYM)\" \"Holz-Holz zweischnittig (Johansen)\" T-72 [ {id=alpha1_deg value=0} {id=alpha2_deg value=0} {id=d value=12} {id=f_ax_rk value=5000} {id=f_ed value=4000} {id=f_u value=400} {id=n_ef value=1} {id=sc value=1} {id=t1 value=60} {id=t2 value=60} ] [ {id=class value=GL24h} {id=class_2 value=GL24h} {id=duration value=medium} {id=kind value=nail} {id=panel value=timber} {id=panel_2 value=timber} {id=wood value=softwood} ]\n  case-t-73 \"Steel-to-timber (EYM)\" \"Stahl-Holz (Johansen)\" T-73 [ {id=alpha1_deg value=0} {id=d value=12} {id=f_ax_rk value=5000} {id=f_ed value=6000} {id=f_u value=400} {id=n_ef value=1} {id=sc value=1} {id=t1 value=60} {id=t_steel value=5} ] [ {id=class value=GL24h} {id=config value=single} {id=duration value=medium} {id=kind value=nail} {id=panel value=timber} {id=wood value=softwood} ]\n  case-t-74 \"Spacing, edge and end distances\" \"Abstände, Rand- und Hirnholzabstände\" T-74 [ {id=a1 value=70} {id=a2 value=50} {id=a3t value=90} {id=a4c value=36} {id=a4t value=40} {id=alpha_deg value=30} {id=d value=12} ] [ {id=kind value=bolt} ]\n  case-t-75 \"Effective number of fasteners\" \"Wirksame Anzahl der Verbindungsmittel\" T-75 [ {id=a1 value=70} {id=alpha_deg value=0} {id=d value=12} {id=f_v_rk value=8000} {id=n value=4} {id=predrilled value=1} ] [ {id=kind value=nail} ]\n  case-t-76 \"Axial resistance of nails, screws, bolts\" \"Axiale Tragfähigkeit von Nägeln, Schrauben, Bolzen\" T-76 [ {id=alpha_deg value=90} {id=d value=12} {id=d_head value=24} {id=f_ax_ed value=3000} {id=f_head_k value=8} {id=kmod value=0.8} {id=l_ef value=60} {id=n_ef value=4} {id=rho_k value=380} {id=t_head_side value=0} {id=t_pen value=60} ] [ {id=kind value=nail} ]\n  case-t-77 \"Combined lateral and axial loading\" \"Kombinierte Quer- und Axialbeanspruchung\" T-77 [ {id=f_ax_ed value=3000} {id=f_ax_rd value=5000} {id=f_v_ed value=3000} {id=f_v_rd value=6000} ] [ {id=kind value=nail} ]\n  case-t-78 \"Splitting and block shear\" \"Aufspalten und Blockscheren\" T-78 [ {id=a_net_t value=4000} {id=a_net_v value=20000} {id=b value=200} {id=f_90_ed value=8000} {id=f_ed value=15000} {id=h value=400} {id=he value=200} {id=sc value=1} {id=w value=1} ] [ {id=class value=GL24h} {id=duration value=medium} ]\n  case-t-79 \"Steel details inside timber connections\" \"Stahlteile in Holzverbindungen\" T-79 [ {id=a_net value=400} {id=d value=12} {id=d0 value=14} {id=e1 value=50} {id=e2 value=30} {id=f_ed value=20000} {id=f_u_bolt value=800} {id=f_u_plate value=360} {id=n_bolts value=1} {id=t_plate value=5} ] [ ]\n  case-t-80 \"Split rings and shear plates\" \"Ring- und Scheibendübel\" T-80 [ {id=a3t value=97.5} {id=alpha_deg value=0} {id=d_c value=65} {id=f_ed value=15000} {id=h_e value=15} {id=kmod value=0.8} {id=rho_k value=380} {id=t_a1 value=45} {id=t_a2 value=75} ] [ {id=members value=timber} ]\n  case-t-81 \"Toothed-plate connectors\" Einpressdübel T-81 [ {id=d_c value=62} {id=f_ed value=20000} {id=k1 value=1} {id=k2 value=1} {id=k3 value=1} {id=k4 value=1} {id=kmod value=0.8} ] [ ]\n  case-t-82 \"Punched metal plate fasteners\" Nagelplatten T-82 [ {id=a_ef value=8000} {id=f_a_k value=3} {id=f_ed value=15000} {id=f_t_k_plate value=100} {id=kmod value=0.8} {id=l_plate value=100} ] [ ]\n  case-t-83 \"Connection stiffness K_ser and K_u\" \"Verbindungssteifigkeit K_ser und K_u\" T-83 [ {id=d value=12} {id=rho_m1 value=420} ] [ {id=kind value=dowel} ]\n  case-t-90 \"Mechanically jointed beams (γ-method)\" \"Nachgiebig verbundene Biegeträger (γ-Verfahren)\" T-90 [ {id=a1 value=4800} {id=a2 value=9600} {id=e1 value=11000} {id=e2 value=11000} {id=h1 value=40} {id=h2 value=80} {id=i1 value=640000} {id=i2 value=38400000} {id=k value=2000} {id=l value=5000} {id=limit_divisor value=300} {id=m_d value=8000000} {id=s1 value=100} {id=v_d value=0} ] [ ]\n  case-t-91 \"Glued thin-webbed beams\" \"Geklebte Träger mit dünnem Steg\" T-91 [ {id=b_f value=100} {id=b_glue value=40} {id=b_w value=40} {id=e_f value=11000} {id=e_w value=4000} {id=f_glue_d value=1} {id=f_v_web_d value=2.153846153846154} {id=h_f value=40} {id=h_w value=300} {id=m_d value=20000000} {id=sc value=1} {id=v_d value=15000} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-92 \"Glued thin-flanged beams\" \"Geklebte Träger mit dünnem Gurt\" T-92 [ {id=b_w value=80} {id=e_f value=11000} {id=e_w value=11000} {id=f_flange_d value=8} {id=h_f value=40} {id=h_w value=300} {id=l value=5000} {id=m_d value=20000000} {id=outstand value=300} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=flange_side value=compression} {id=situation value=persistent} ]\n  case-t-93 \"Mechanically jointed columns\" \"Mechanisch verbundene Druckstäbe\" T-93 [ {id=area value=30000} {id=i1 value=14} {id=i_tot value=40} {id=l1 value=600} {id=lef value=3000} {id=n_c value=60000} {id=n_parts value=2} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=joint value=nailed} {id=situation value=persistent} ]\n  case-t-94 \"Roof, floor and wall diaphragms\" \"Dach-, Decken- und Wandscheiben\" T-94 [ {id=b_i value=1200} {id=f_d value=15000} {id=f_f_rd value=3000} {id=f_v_ed value=3000} {id=h value=400} {id=k_d value=1} {id=k_n value=1} {id=k_op value=1} {id=k_q value=1} {id=l_dia value=12000} {id=n_panels value=3} {id=q_v value=0} {id=q_v_rd value=3} {id=r_hold_down value=20000} {id=s value=75} ] [ {id=method value=A} ]\n  case-t-95 \"Trusses and stabilising loads\" \"Fachwerkträger und Stabilisierungslasten\" T-95 [ {id=bays value=6} {id=chord_b value=100} {id=chord_h value=200} {id=height value=900} {id=l_m value=6} {id=n_braced value=4} {id=n_d value=5000} {id=q_rd value=1500} {id=span value=6000} {id=web_b value=80} {id=web_h value=120} ] [ {id=kind value=warren} {id=product value=solid} ]\n  case-t-96 \"Bracing systems and restraints\" \"Aussteifungssysteme und Halterungen\" T-96 [ {id=brace_b value=60} {id=brace_h value=120} {id=f_rd value=2000} {id=k_br value=500} {id=l_m value=6} {id=member_b value=100} {id=member_h value=200} {id=n_braced value=4} {id=n_d value=5000} {id=spacing value=800} ] [ {id=kind value=plan-bracing} ]\n  case-t-97 \"Cross-laminated timber\" Brettsperrholz T-97 [ {id=f_r_k value=1} {id=f_v_clt_k value=5} {id=g_r value=50} {id=l value=4000} {id=limit_divisor value=300} {id=m_d value=10000} {id=n_layers value=3} {id=o1 value=1} {id=o2 value=0} {id=o3 value=1} {id=sc value=1} {id=t1 value=30} {id=t2 value=40} {id=t3 value=30} {id=v_d value=10} ] [ {id=class value=CLT100} {id=duration value=medium} ]\n  case-t-98 \"Timber behaviour factor q\" \"Verhaltensbeiwert q für Holz\" T-98 [ ] [ {id=ductility value=DCM} {id=system value=nailed_wall} ]\n  case-t-100 \"Charring depth\" Abbrandtiefe T-100 [ {id=h_p value=20} {id=rho_k value=380} {id=series value=0} {id=t_min value=30} ] [ {id=char_material value=glulam} {id=class value=GL24h} ]\n  case-t-101 \"Reduced cross-section method\" \"Methode des reduzierten Querschnitts\" T-101 [ {id=b value=200} {id=face_bottom value=1} {id=face_left value=1} {id=face_right value=1} {id=face_top value=0} {id=h value=400} {id=m_fi value=60000000} {id=t_req value=60} ] [ {id=class value=GL28h} ]\n  case-t-102 \"Zero-strength layer method\" \"Methode der Nullfestigkeitsschicht\" T-102 [ {id=b value=200} {id=face_bottom value=1} {id=face_left value=1} {id=face_right value=1} {id=face_top value=0} {id=h value=400} {id=m_fi value=60000000} {id=t_req value=60} ] [ {id=class value=GL24h} ]\n  case-t-103 \"Protected members, claddings\" \"Geschützte Bauteile, Bekleidungen\" T-103 [ {id=h_p value=20} {id=t_min value=30} ] [ {id=board value=F} {id=class value=GL24h} ]\n  case-t-104 \"Connections in fire\" \"Verbindungen im Brandfall\" T-104 [ {id=beta_n value=0.7} {id=f_fi_d value=3000} {id=f_rd_20 value=9000} {id=f_v_rk value=8000} {id=k_fire value=0.05} {id=k_flux value=1.5} {id=n_ef value=1} {id=shear_planes value=1} {id=t_req value=30} ] [ {id=side_members value=timber} ]\n  case-t-105 \"Fire-separating assemblies\" \"Raumabschließende Bauteile\" T-105 [ {id=h1 value=18} {id=n_layers value=1} {id=t_req value=30} ] [ {id=kind1 value=gypsum_f} ]\n  case-t-106 \"Reduced properties method\" \"Methode der reduzierten Eigenschaften\" T-106 [ {id=b value=200} {id=face_bottom value=1} {id=face_left value=1} {id=face_right value=1} {id=face_top value=0} {id=h value=400} {id=m_fi value=60000000} {id=t_req value=60} ] [ {id=class value=GL28h} ]\n  case-t-107 \"CLT charring with fall-off\" \"BSP-Abbrand mit Abfallen der Kohleschicht\" T-107 [ {id=fall_off value=1} {id=fall_off_factor value=2} {id=m_fi value=2000} {id=n_layers value=5} {id=o1 value=1} {id=o2 value=0} {id=o3 value=1} {id=o4 value=0} {id=o5 value=1} {id=protect_mm value=25} {id=t1 value=30} {id=t2 value=30} {id=t3 value=30} {id=t4 value=30} {id=t5 value=30} {id=t_req value=90} ] [ {id=class value=CLT100} ]\n  case-t-66 \"Walking excitation of footbridges\" \"Fußgängeranregung von Fußgängerbrücken\" T-66 [ {id=a_limit value=0.7} {id=ei_nm2 value=850000000} {id=mass_kg_m value=800} {id=n_peds value=20} {id=span_m value=30} {id=zeta value=0.015} ] [ {id=comfort value=normal} {id=crowd_model value=en1995-2} ]\n  case-t-120 \"Pedestrian dynamics\" Fußgängerdynamik T-120 [ {id=a_limit value=0.7} {id=ei_nm2 value=85000000} {id=mass_kg_m value=220} {id=n_peds value=0} {id=span_m value=12} {id=zeta value=0.015} ] [ {id=comfort value=normal} {id=crowd_model value=en1995-2} ]\n  case-t-121 Fatigue Ermüdung T-121 [ {id=ds1 value=1.2} {id=ds2 value=0.6} {id=ds_cut value=0} {id=n1 value=2000000} {id=n2 value=50000000} {id=sn_a value=15} {id=sn_b value=4} {id=years value=1} ] [ ]\n  case-t-122 \"Stress-laminated decks\" \"Vorgespannte Brettstapeldecks\" T-122 [ {id=bar_area value=804} {id=bar_spacing value=800} {id=deck_depth value=250} {id=f_bar_d value=700} {id=loss value=0.55} {id=loss_creep value=0.25} {id=loss_mc value=0.1} {id=loss_relax value=0.15} {id=mu value=0.3} {id=plate_a value=22500} {id=sigma_p_0 value=1} ] [ ]\n  case-t-123 \"Connections in bridges\" \"Verbindungen in Brücken\" T-123 [ {id=f_ed value=18000} {id=f_v_rk value=8000} {id=kmod value=0.8} {id=n value=4} ] [ ]\n  case-t-124 \"Combined bridge assessment\" \"Gesamtnachweis Brücke\" T-124 [ {id=a_limit value=0.7} {id=ds1 value=10} {id=ds_cut value=0} {id=ei_nm2 value=850000000} {id=loss value=0.55} {id=mass_kg_m value=800} {id=mu value=0.3} {id=n1 value=1000000} {id=n_peds value=0} {id=sn_a value=15} {id=sn_b value=4} {id=span_m value=30} {id=years value=1} {id=zeta value=0.015} ] [ {id=comfort value=normal} {id=crowd_model value=en1995-2} ]\n}\nplacements [id:TEXT x:NUM y:NUM z:NUM yaw:NUM] {\n}\ntapers [id:TEXT member-id:TEXT kind:ENUM taper-angle-rad:NUM apex-depth-m:QTY inner-radius-m:QTY lamella-thickness-m:QTY apex-angle-rad:NUM tension-side:ENUM rods:UINT rod-resistance-n:QTY] {\n}\ncutouts [id:TEXT member-id:TEXT kind:ENUM face:ENUM distance-m:QTY length-m:QTY depth-m:QTY centre-height-m:QTY slope:NUM rods:UINT rod-resistance-n:QTY] {\n}\nfasteners [id:TEXT connection-id:TEXT member-id:TEXT columns:UINT lines:UINT spacing-parallel-m:QTY spacing-perpendicular-m:QTY end-distance-m:QTY edge-distance-m:QTY offset-x-m:QTY offset-y-m:QTY load-angle-rad:NUM positions:TABLE] {\n}\npanels [id:TEXT strength-class:ENUM service-class:UINT load-duration:ENUM layers:TABLE span-m:QTY width-m:QTY load-pa:QTY fire-duration-s:QTY] {\n}\nfloors [id:TEXT member-id:TEXT span-m:QTY width-m:QTY joist-spacing-m:QTY ei-l-n-m2-per-m:NUM ei-b-n-m2-per-m:NUM mass-kg-per-m2:NUM damping-ratio:NUM permanent-load-pa:QTY imposed-load-pa:QTY psi-2:NUM] {\n}\ndiaphragms [id:TEXT kind:ENUM method:ENUM panel-width-m:QTY wall-height-m:QTY fastener-spacing-m:QTY panels:UINT fastener-capacity-n:QTY shear-ed-n:QTY hold-down-n:QTY diaphragm-force-n:QTY diaphragm-length-m:QTY shear-resistance-n-per-m:QTY] {\n}\ntrusses [id:TEXT kind:ENUM product:ENUM span-m:QTY height-m:QTY bays:UINT chord-width-m:QTY chord-depth-m:QTY web-width-m:QTY web-depth-m:QTY chord-force-n:QTY restraint-length-m:QTY bracing-capacity-n-per-m:QTY] {\n}\nbracings [id:TEXT kind:ENUM member-id:TEXT stabilised-count:UINT spacing-m:QTY length-m:QTY brace-width-m:QTY brace-depth-m:QTY compression-force-n:QTY resistance-n:QTY stiffness-n-per-m:QTY] {\n}\ndecks [id:TEXT lamination-product:ENUM bar-product:ENUM span-m:QTY deck-width-m:QTY deck-depth-m:QTY lamination-width-m:QTY bar-spacing-m:QTY bar-diameter-m:QTY plate-side-m:QTY initial-prestress-pa:QTY loss-relaxation:NUM loss-creep:NUM loss-moisture:NUM bar-resistance-pa:QTY shear-stress-pa:QTY compression-perpendicular-pa:QTY wheel-load-n:QTY wheel-contact-m:QTY] {\n}\n",
+        "artifactJson": "semio norm.en1995.dsl v1\nannex=de uls-equation=eq610 reliability-class=rc2\nmembers [id:TEXT label-en:TEXT label-de:TEXT role:ENUM strength-class:ENUM service-class:UINT support:ENUM b-m:QTY h-m:QTY span-m:QTY support-length-m:QTY bearing-length-m:QTY buckling-length-y-m:QTY buckling-length-z-m:QTY lateral-restraint-spacing-m:QTY notch-depth-m:QTY notch-distance-m:QTY mass-kg-per-m:NUM mass-kg-per-m2:NUM damping-xi:NUM fire-duration-s:QTY bridge-n-obs:NUM bridge-t-l-years:NUM bridge-beta:NUM bridge-a:NUM bridge-b:NUM bridge-crowd-per-m2:NUM bridge-deck-width-m:QTY actions:TABLE] {\n  beam-B1 \"Main glulam floor beam B1\" \"Hauptträger BSH Decke B1\" floor gl28h 1 simply-supported 0.2m 0.4m 5m 0.15m 0.15m 5m 1.5m 1.5m 0m 0m 120 450 0.04 0s 0 0 0 0 0 0 0m [ {id=g kind=permanent category=not-imposed load-duration=permanent q-line-n-per-m=2500N/m f-point-n=0N m-k-nm=0N*m v-k-n=0N n-k-n=0N n-t-k-n=0N f-c90-k-n=0N} {id=q kind=imposed category=a load-duration=medium q-line-n-per-m=3000N/m f-point-n=0N m-k-nm=0N*m v-k-n=0N n-k-n=0N n-t-k-n=0N f-c90-k-n=0N} ]\n}\nconnections [id:TEXT label-en:TEXT label-de:TEXT fastener-type:ENUM strength-class:ENUM service-class:UINT diameter-m:QTY number:UINT rows:UINT spacing-m:QTY edge-distance-m:QTY end-distance-m:QTY t1-m:QTY t2-m:QTY steel-plate:BOOL steel-plate-thickness-m:QTY shear-planes:UINT f-u-k:QTY load-direction:ENUM load-angle-rad:NUM actions:TABLE] {\n  conn-C1 \"Bolt group at support\" \"Schraubverbund am Auflager\" bolt gl28h 1 0.012m 8 2 0.09m 0.048m 0.096m 0.2m 0.2m false 0m 1 400000000Pa not-entered 0 [ {id=g kind=permanent category=not-imposed load-duration=permanent f-k-n=8000N} {id=q kind=imposed category=a load-duration=medium f-k-n=10000N} ]\n}\ncases [id:TEXT label-en:TEXT label-de:TEXT entry-id:TEXT numbers:TABLE texts:TABLE] {\n  case-t-01 \"Strength class properties\" Festigkeitsklassen-Kennwerte T-01 [ ] [ {id=class value=GL24h} ]\n  case-t-02 \"Modification factor k_mod\" \"Modifikationsbeiwert k_mod\" T-02 [ {id=kmod_2 value=0.8} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} ]\n  case-t-03 \"Partial factor γ_M\" \"Teilsicherheitsbeiwert γ_M\" T-03 [ ] [ {id=material value=glulam} {id=situation value=persistent} ]\n  case-t-04 \"Deformation factor k_def\" \"Verformungsbeiwert k_def\" T-04 [ {id=psi_2 value=0.3} {id=sc value=1} {id=u_inst_g value=6} {id=u_inst_q value=4} ] [ {id=material value=glulam} ]\n  case-t-05 \"Size factor k_h\" \"Größenbeiwert k_h\" T-05 [ {id=h value=400} {id=length value=3000} {id=volume value=400000000} ] [ {id=class value=GL24h} ]\n  case-t-06 \"Design strengths\" Bemessungsfestigkeiten T-06 [ {id=h value=400} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-10 \"Tension parallel to grain\" \"Zug parallel zur Faser\" T-10 [ {id=area_net value=80000} {id=b value=200} {id=h value=400} {id=length value=3000} {id=n_t value=150000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-11 \"Tension perpendicular to grain\" \"Zug quer zur Faser\" T-11 [ {id=sc value=1} {id=sigma_t_90 value=0.3} {id=volume value=10000000} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-12 \"Compression parallel to grain\" \"Druck parallel zur Faser\" T-12 [ {id=b value=200} {id=h value=400} {id=n_c value=400000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-13 \"Compression perpendicular to grain\" \"Druck quer zur Faser\" T-13 [ {id=a_left value=1000} {id=a_right value=1000} {id=b value=100} {id=f_c90 value=20000} {id=h value=400} {id=l value=100} {id=l1 value=1000} {id=sc value=1} ] [ {id=class value=C24} {id=duration value=medium} {id=situation value=persistent} {id=support value=discrete} ]\n  case-t-14 Bending Biegung T-14 [ {id=b value=120} {id=h value=240} {id=m_y value=9000000} {id=m_z value=1000000} {id=sc value=1} ] [ {id=class value=C24} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-15 Shear Schub T-15 [ {id=a_support value=1000} {id=b value=200} {id=h value=400} {id=sc value=1} {id=v value=40000} {id=v_point value=40000} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-16 Torsion Torsion T-16 [ {id=b value=200} {id=h value=400} {id=m_t value=3000000} {id=sc value=1} {id=tau_v value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=shape value=rect} {id=situation value=persistent} ]\n  case-t-17 \"Axial force and bending combined\" \"Normalkraft und Biegung kombiniert\" T-17 [ {id=b value=200} {id=h value=400} {id=length value=3000} {id=m_y value=40000000} {id=m_z value=4000000} {id=n_c value=100000} {id=n_t value=80000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-18 \"Net sections, notches and holes\" \"Nettoquerschnitte, Ausklinkungen und Löcher\" T-18 [ {id=b value=200} {id=h value=400} {id=hole_count value=2} {id=hole_d value=18} {id=length value=3000} {id=n_t value=150000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-50 \"System strength\" Systemfestigkeit T-50 [ {id=b value=200} {id=distributing value=1} {id=h value=400} {id=m_y value=50000000} {id=n_members value=5} {id=sc value=1} {id=spacing_m value=0.6} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-20 \"Column buckling\" \"Knicken von Stäben\" T-20 [ {id=b value=100} {id=h value=100} {id=lef_y value=3000} {id=lef_z value=3000} {id=m_y value=0} {id=m_z value=0} {id=n_c value=30000} {id=sc value=1} ] [ {id=class value=C24} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-21 \"Compression with bending, governing axis\" \"Druck mit Biegung, maßgebende Achse\" T-21 [ {id=b value=200} {id=h value=400} {id=lef_y value=3000} {id=lef_z value=3000} {id=m_y value=40000000} {id=m_z value=4000000} {id=n_c value=100000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-22 \"Lateral-torsional buckling\" Biegedrillknicken T-22 [ {id=b value=120} {id=h value=400} {id=l value=5000} {id=lef value=4500} {id=m_y value=30000000} {id=restrained value=0} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=load_case value=udl_ss} {id=load_pos value=centroid} {id=situation value=persistent} ]\n  case-t-23 \"Biaxial stability interaction\" \"Zweiachsige Stabilitätsinteraktion\" T-23 [ {id=b value=200} {id=h value=400} {id=l value=5000} {id=lef_y value=3000} {id=lef_z value=3000} {id=m_y value=40000000} {id=m_z value=4000000} {id=n_c value=100000} {id=restrained value=0} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=load_case value=udl} {id=load_pos value=centroid} {id=situation value=persistent} ]\n  case-t-24 \"Second-order analysis with bow imperfection\" \"Berechnung nach Theorie II. Ordnung mit Vorkrümmung\" T-24 [ {id=b value=200} {id=h value=400} {id=lef_y value=4000} {id=m_y value=15000000} {id=n_c value=100000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-30 \"Single tapered beam\" \"Einfach geneigter Träger\" T-30 [ {id=alpha_deg value=6} {id=b value=140} {id=h value=500} {id=l value=6000} {id=m_d value=60000000} {id=point_share value=0} {id=sc value=1} ] [ {id=class value=GL28h} {id=duration value=medium} {id=load_case value=udl_ss} {id=side value=compression} {id=situation value=persistent} ]\n  case-t-31 \"Double tapered, curved and pitched cambered beam\" \"Satteldach-, gekrümmter und gekrümmter Satteldachträger\" T-31 [ {id=alpha_ap_deg value=10} {id=b value=160} {id=h_ap value=900} {id=m_ap value=120000000} {id=r_in value=12000} {id=sc value=1} {id=t_lam value=33} ] [ {id=class value=GL28h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-32 \"Tension perpendicular at apex\" \"Querzug im Firstbereich\" T-32 [ {id=alpha_ap_deg value=10} {id=b value=200} {id=h_ap value=900} {id=m_ap value=120000000} {id=p_d value=15} {id=r_in value=12000} {id=sc value=1} {id=tau_d value=0.8} {id=v_beam value=500000000} ] [ {id=class value=GL24h} {id=duration value=medium} {id=shape value=double_tapered} {id=situation value=persistent} ]\n  case-t-33 \"Reinforced apex zone\" \"Verstärkter Firstbereich\" T-33 [ {id=alpha_ap_deg value=0} {id=b value=200} {id=gamma_m_conn value=1.3} {id=h_ap value=900} {id=m_ap value=120000000} {id=n_rods value=2} {id=r_ax_k value=40000} {id=r_in value=12000} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-45 \"Notch at support\" \"Ausklinkung am Auflager\" T-45 [ {id=b value=120} {id=h value=240} {id=h_ef value=180} {id=incl value=0} {id=sc value=1} {id=v_d value=20000} {id=x value=30} ] [ {id=class value=C24} {id=duration value=medium} {id=side value=support} {id=situation value=persistent} ]\n  case-t-46 \"Reinforced notch\" \"Verstärkte Ausklinkung\" T-46 [ {id=gamma_m_conn value=1.3} {id=h value=400} {id=h_ef value=300} {id=n_rods value=2} {id=r_ax_k value=40000} {id=sc value=1} {id=v_d value=40000} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-60 \"Instantaneous deflection\" Anfangsdurchbiegung T-60 [ {id=b value=200} {id=h value=400} {id=h_a value=400} {id=h_b value=400} {id=l value=5000} {id=limit_divisor value=300} {id=load_g value=1.5} {id=load_q value=2} ] [ {id=class value=GL24h} {id=load_case value=udl_ss} ]\n  case-t-61 \"Final and net final deflection\" \"Enddurchbiegung und Netto-Enddurchbiegung\" T-61 [ {id=b value=200} {id=h value=400} {id=l value=5000} {id=limit_fin_divisor value=150} {id=limit_net_divisor value=200} {id=load_g value=1.5} {id=load_q value=2} {id=psi_2 value=0.3} {id=sc value=1} {id=w_c value=0} {id=w_q2 value=0} ] [ {id=class value=GL24h} {id=load_case value=udl_ss} ]\n  case-t-62 \"Slip contribution\" \"Nachgiebigkeit der Verbindung\" T-62 [ {id=a1 value=4800} {id=a2 value=9600} {id=a3 value=4800} {id=e1 value=11000} {id=e2 value=11000} {id=e3 value=11000} {id=h1 value=60} {id=h2 value=160} {id=h3 value=60} {id=i1 value=640000} {id=i2 value=5120000} {id=i3 value=640000} {id=k_ser value=2000} {id=l value=5000} {id=limit_divisor value=300} {id=load_g value=1.5} {id=s1 value=100} {id=s3 value=100} ] [ ]\n  case-t-63 \"Floor vibration frequency\" \"Eigenfrequenz der Decke\" T-63 [ {id=ei_l value=12500000} {id=mass_kg_m2 value=150} {id=span_m value=4.5} ] [ ]\n  case-t-64 \"Unit point load deflection\" \"Verformung unter Einheitslast\" T-64 [ {id=a_mm_per_kn value=1.8} {id=ei_b value=1000000} {id=ei_l value=12500000} {id=force_n value=1000} {id=span_m value=4.5} {id=width_m value=4} ] [ ]\n  case-t-65 \"Unit impulse velocity response\" Einheitsimpuls-Geschwindigkeitsantwort T-65 [ {id=b_vel value=100} {id=ei_b value=1000000} {id=ei_l value=12500000} {id=mass_kg_m2 value=150} {id=span_m value=4.5} {id=width_m value=4} {id=zeta value=0.02} ] [ ]\n  case-t-70 \"Embedment strength and yield moment\" \"Lochleibungsfestigkeit und Fließmoment\" T-70 [ {id=alpha_deg value=0} {id=d value=12} {id=f_u value=400} ] [ {id=class value=C24} {id=kind value=nail} {id=panel value=timber} {id=wood value=softwood} ]\n  case-t-71 \"Timber-to-timber single shear (EYM)\" \"Holz-Holz einschnittig (Johansen)\" T-71 [ {id=alpha1_deg value=0} {id=alpha2_deg value=0} {id=d value=12} {id=f_ax_rk value=0} {id=f_u value=400} {id=n_ef value=1} {id=sc value=1} {id=t1 value=60} {id=t2 value=60} ] [ {id=class value=C24} {id=class_2 value=GL24h} {id=duration value=medium} {id=kind value=nail} {id=panel value=timber} {id=panel_2 value=timber} {id=wood value=softwood} ]\n  case-t-72 \"Timber-to-timber double shear (EYM)\" \"Holz-Holz zweischnittig (Johansen)\" T-72 [ {id=alpha1_deg value=0} {id=alpha2_deg value=0} {id=d value=12} {id=f_ax_rk value=5000} {id=f_ed value=4000} {id=f_u value=400} {id=n_ef value=1} {id=sc value=1} {id=t1 value=60} {id=t2 value=60} ] [ {id=class value=GL24h} {id=class_2 value=GL24h} {id=duration value=medium} {id=kind value=nail} {id=panel value=timber} {id=panel_2 value=timber} {id=wood value=softwood} ]\n  case-t-73 \"Steel-to-timber (EYM)\" \"Stahl-Holz (Johansen)\" T-73 [ {id=alpha1_deg value=0} {id=d value=12} {id=f_ax_rk value=5000} {id=f_ed value=6000} {id=f_u value=400} {id=n_ef value=1} {id=sc value=1} {id=t1 value=60} {id=t_steel value=5} ] [ {id=class value=GL24h} {id=config value=single} {id=duration value=medium} {id=kind value=nail} {id=panel value=timber} {id=wood value=softwood} ]\n  case-t-74 \"Spacing, edge and end distances\" \"Abstände, Rand- und Hirnholzabstände\" T-74 [ {id=a1 value=70} {id=a2 value=50} {id=a3t value=90} {id=a4c value=36} {id=a4t value=40} {id=alpha_deg value=30} {id=d value=12} ] [ {id=kind value=bolt} ]\n  case-t-75 \"Effective number of fasteners\" \"Wirksame Anzahl der Verbindungsmittel\" T-75 [ {id=a1 value=70} {id=alpha_deg value=0} {id=d value=12} {id=f_v_rk value=8000} {id=n value=4} {id=predrilled value=1} ] [ {id=kind value=nail} ]\n  case-t-76 \"Axial resistance of nails, screws, bolts\" \"Axiale Tragfähigkeit von Nägeln, Schrauben, Bolzen\" T-76 [ {id=alpha_deg value=90} {id=d value=4} {id=d_head value=8} {id=f_ax_ed value=300} {id=f_head_k value=8} {id=kmod value=0.8} {id=l_ef value=60} {id=n_ef value=4} {id=rho_k value=380} {id=t_head_side value=0} {id=t_pen value=50} ] [ {id=kind value=nail} ]\n  case-t-77 \"Combined lateral and axial loading\" \"Kombinierte Quer- und Axialbeanspruchung\" T-77 [ {id=f_ax_ed value=3000} {id=f_ax_rd value=5000} {id=f_v_ed value=3000} {id=f_v_rd value=6000} ] [ {id=kind value=nail} ]\n  case-t-78 \"Splitting and block shear\" \"Aufspalten und Blockscheren\" T-78 [ {id=a_net_t value=4000} {id=a_net_v value=20000} {id=b value=200} {id=f_90_ed value=8000} {id=f_ed value=15000} {id=h value=400} {id=he value=200} {id=sc value=1} {id=w value=1} ] [ {id=class value=GL24h} {id=duration value=medium} ]\n  case-t-79 \"Steel details inside timber connections\" \"Stahlteile in Holzverbindungen\" T-79 [ {id=a_net value=400} {id=d value=12} {id=d0 value=14} {id=e1 value=50} {id=e2 value=30} {id=f_ed value=20000} {id=f_u_bolt value=800} {id=f_u_plate value=360} {id=n_bolts value=1} {id=t_plate value=5} ] [ ]\n  case-t-80 \"Split rings and shear plates\" \"Ring- und Scheibendübel\" T-80 [ {id=a3t value=97.5} {id=alpha_deg value=0} {id=d_c value=65} {id=f_ed value=15000} {id=h_e value=15} {id=kmod value=0.8} {id=rho_k value=380} {id=t_a1 value=45} {id=t_a2 value=75} ] [ {id=members value=timber} ]\n  case-t-81 \"Toothed-plate connectors\" Einpressdübel T-81 [ {id=d_c value=62} {id=f_ed value=20000} {id=k1 value=1} {id=k2 value=1} {id=k3 value=1} {id=k4 value=1} {id=kmod value=0.8} ] [ ]\n  case-t-82 \"Punched metal plate fasteners\" Nagelplatten T-82 [ {id=a_ef value=8000} {id=f_a_k value=3} {id=f_ed value=15000} {id=f_t_k_plate value=100} {id=kmod value=0.8} {id=l_plate value=100} ] [ ]\n  case-t-83 \"Connection stiffness K_ser and K_u\" \"Verbindungssteifigkeit K_ser und K_u\" T-83 [ {id=d value=12} {id=rho_m1 value=420} ] [ {id=kind value=dowel} ]\n  case-t-90 \"Mechanically jointed beams (γ-method)\" \"Nachgiebig verbundene Biegeträger (γ-Verfahren)\" T-90 [ {id=a1 value=4800} {id=a2 value=9600} {id=e1 value=11000} {id=e2 value=11000} {id=h1 value=40} {id=h2 value=80} {id=i1 value=640000} {id=i2 value=38400000} {id=k value=2000} {id=l value=5000} {id=limit_divisor value=300} {id=m_d value=8000000} {id=s1 value=100} {id=v_d value=0} ] [ ]\n  case-t-91 \"Glued thin-webbed beams\" \"Geklebte Träger mit dünnem Steg\" T-91 [ {id=b_f value=100} {id=b_glue value=40} {id=b_w value=40} {id=e_f value=11000} {id=e_w value=4000} {id=f_glue_d value=1} {id=f_v_web_d value=2.153846153846154} {id=h_f value=40} {id=h_w value=300} {id=m_d value=20000000} {id=sc value=1} {id=v_d value=15000} ] [ {id=class value=GL24h} {id=duration value=medium} {id=situation value=persistent} ]\n  case-t-92 \"Glued thin-flanged beams\" \"Geklebte Träger mit dünnem Gurt\" T-92 [ {id=b_w value=80} {id=e_f value=11000} {id=e_w value=11000} {id=f_flange_d value=8} {id=h_f value=40} {id=h_w value=300} {id=l value=5000} {id=m_d value=20000000} {id=outstand value=300} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=flange_side value=compression} {id=situation value=persistent} ]\n  case-t-93 \"Mechanically jointed columns\" \"Mechanisch verbundene Druckstäbe\" T-93 [ {id=area value=30000} {id=i1 value=14} {id=i_tot value=40} {id=l1 value=600} {id=lef value=3000} {id=n_c value=60000} {id=n_parts value=2} {id=sc value=1} ] [ {id=class value=GL24h} {id=duration value=medium} {id=joint value=nailed} {id=situation value=persistent} ]\n  case-t-94 \"Roof, floor and wall diaphragms\" \"Dach-, Decken- und Wandscheiben\" T-94 [ {id=b_i value=1200} {id=f_d value=15000} {id=f_f_rd value=3000} {id=f_v_ed value=3000} {id=h value=400} {id=k_d value=1} {id=k_n value=1} {id=k_op value=1} {id=k_q value=1} {id=l_dia value=12000} {id=n_panels value=3} {id=q_v value=0} {id=q_v_rd value=3} {id=r_hold_down value=20000} {id=s value=75} ] [ {id=method value=A} ]\n  case-t-95 \"Trusses and stabilising loads\" \"Fachwerkträger und Stabilisierungslasten\" T-95 [ {id=bays value=6} {id=chord_b value=100} {id=chord_h value=200} {id=height value=900} {id=l_m value=6} {id=n_braced value=4} {id=n_d value=5000} {id=q_rd value=1500} {id=span value=6000} {id=web_b value=80} {id=web_h value=120} ] [ {id=kind value=warren} {id=product value=solid} ]\n  case-t-96 \"Bracing systems and restraints\" \"Aussteifungssysteme und Halterungen\" T-96 [ {id=brace_b value=60} {id=brace_h value=120} {id=f_rd value=2000} {id=k_br value=500} {id=l_m value=6} {id=member_b value=100} {id=member_h value=200} {id=n_braced value=4} {id=n_d value=5000} {id=spacing value=800} ] [ {id=kind value=plan-bracing} ]\n  case-t-97 \"Cross-laminated timber\" Brettsperrholz T-97 [ {id=f_r_k value=1} {id=f_v_clt_k value=5} {id=g_r value=50} {id=l value=4000} {id=limit_divisor value=300} {id=m_d value=10000} {id=n_layers value=3} {id=o1 value=1} {id=o2 value=0} {id=o3 value=1} {id=sc value=1} {id=t1 value=30} {id=t2 value=40} {id=t3 value=30} {id=v_d value=10} ] [ {id=class value=CLT100} {id=duration value=medium} ]\n  case-t-98 \"Timber behaviour factor q\" \"Verhaltensbeiwert q für Holz\" T-98 [ ] [ {id=ductility value=DCM} {id=system value=nailed_wall} ]\n  case-t-100 \"Charring depth\" Abbrandtiefe T-100 [ {id=h_p value=20} {id=rho_k value=380} {id=series value=0} {id=t_min value=30} ] [ {id=char_material value=glulam} {id=class value=GL24h} ]\n  case-t-101 \"Reduced cross-section method\" \"Methode des reduzierten Querschnitts\" T-101 [ {id=b value=200} {id=face_bottom value=1} {id=face_left value=1} {id=face_right value=1} {id=face_top value=0} {id=h value=400} {id=m_fi value=60000000} {id=t_req value=60} ] [ {id=class value=GL28h} ]\n  case-t-102 \"Zero-strength layer method\" \"Methode der Nullfestigkeitsschicht\" T-102 [ {id=b value=200} {id=face_bottom value=1} {id=face_left value=1} {id=face_right value=1} {id=face_top value=0} {id=h value=400} {id=m_fi value=60000000} {id=t_req value=60} ] [ {id=class value=GL24h} ]\n  case-t-103 \"Protected members, claddings\" \"Geschützte Bauteile, Bekleidungen\" T-103 [ {id=h_p value=20} {id=t_min value=30} ] [ {id=board value=F} {id=class value=GL24h} ]\n  case-t-104 \"Connections in fire\" \"Verbindungen im Brandfall\" T-104 [ {id=beta_n value=0.7} {id=f_fi_d value=3000} {id=f_rd_20 value=9000} {id=f_v_rk value=8000} {id=k_fire value=0.05} {id=k_flux value=1.5} {id=n_ef value=1} {id=shear_planes value=1} {id=t_req value=30} ] [ {id=side_members value=timber} ]\n  case-t-105 \"Fire-separating assemblies\" \"Raumabschließende Bauteile\" T-105 [ {id=h1 value=18} {id=n_layers value=1} {id=t_req value=30} ] [ {id=kind1 value=gypsum_f} ]\n  case-t-106 \"Reduced properties method\" \"Methode der reduzierten Eigenschaften\" T-106 [ {id=b value=200} {id=face_bottom value=1} {id=face_left value=1} {id=face_right value=1} {id=face_top value=0} {id=h value=400} {id=m_fi value=60000000} {id=t_req value=60} ] [ {id=class value=GL28h} ]\n  case-t-107 \"CLT charring with fall-off\" \"BSP-Abbrand mit Abfallen der Kohleschicht\" T-107 [ {id=fall_off value=1} {id=fall_off_factor value=2} {id=m_fi value=2000} {id=n_layers value=5} {id=o1 value=1} {id=o2 value=0} {id=o3 value=1} {id=o4 value=0} {id=o5 value=1} {id=protect_mm value=25} {id=t1 value=30} {id=t2 value=30} {id=t3 value=30} {id=t4 value=30} {id=t5 value=30} {id=t_req value=90} ] [ {id=class value=CLT100} ]\n  case-t-66 \"Walking excitation of footbridges\" \"Fußgängeranregung von Fußgängerbrücken\" T-66 [ {id=a_limit value=0.7} {id=ei_nm2 value=850000000} {id=mass_kg_m value=800} {id=n_peds value=20} {id=span_m value=30} {id=zeta value=0.015} ] [ {id=comfort value=normal} {id=crowd_model value=en1995-2} ]\n  case-t-120 \"Pedestrian dynamics\" Fußgängerdynamik T-120 [ {id=a_limit value=0.7} {id=ei_nm2 value=85000000} {id=mass_kg_m value=220} {id=n_peds value=0} {id=span_m value=12} {id=zeta value=0.015} ] [ {id=comfort value=normal} {id=crowd_model value=en1995-2} ]\n  case-t-121 Fatigue Ermüdung T-121 [ {id=ds1 value=1.2} {id=ds2 value=0.6} {id=ds_cut value=0} {id=n1 value=2000000} {id=n2 value=50000000} {id=sn_a value=15} {id=sn_b value=4} {id=years value=1} ] [ ]\n  case-t-122 \"Stress-laminated decks\" \"Vorgespannte Brettstapeldecks\" T-122 [ {id=bar_area value=804} {id=bar_spacing value=800} {id=deck_depth value=250} {id=f_bar_d value=700} {id=loss value=0.55} {id=loss_creep value=0.25} {id=loss_mc value=0.1} {id=loss_relax value=0.15} {id=mu value=0.3} {id=plate_a value=22500} {id=sigma_p_0 value=1} ] [ ]\n  case-t-123 \"Connections in bridges\" \"Verbindungen in Brücken\" T-123 [ {id=f_ed value=18000} {id=f_v_rk value=8000} {id=kmod value=0.8} {id=n value=4} ] [ ]\n  case-t-124 \"Combined bridge assessment\" \"Gesamtnachweis Brücke\" T-124 [ {id=a_limit value=0.7} {id=ds1 value=10} {id=ds_cut value=0} {id=ei_nm2 value=850000000} {id=loss value=0.55} {id=mass_kg_m value=800} {id=mu value=0.3} {id=n1 value=1000000} {id=n_peds value=0} {id=sn_a value=15} {id=sn_b value=4} {id=span_m value=30} {id=years value=1} {id=zeta value=0.015} ] [ {id=comfort value=normal} {id=crowd_model value=en1995-2} ]\n}\nplacements [id:TEXT x:NUM y:NUM z:NUM yaw:NUM] {\n}\ntapers [id:TEXT member-id:TEXT kind:ENUM taper-angle-rad:NUM apex-depth-m:QTY inner-radius-m:QTY lamella-thickness-m:QTY apex-angle-rad:NUM tension-side:ENUM rods:UINT rod-resistance-n:QTY] {\n}\ncutouts [id:TEXT member-id:TEXT kind:ENUM face:ENUM distance-m:QTY length-m:QTY depth-m:QTY centre-height-m:QTY slope:NUM rods:UINT rod-resistance-n:QTY] {\n}\nfasteners [id:TEXT connection-id:TEXT member-id:TEXT columns:UINT lines:UINT spacing-parallel-m:QTY spacing-perpendicular-m:QTY end-distance-m:QTY edge-distance-m:QTY offset-x-m:QTY offset-y-m:QTY load-angle-rad:NUM positions:TABLE] {\n}\npanels [id:TEXT strength-class:ENUM service-class:UINT load-duration:ENUM layers:TABLE span-m:QTY width-m:QTY load-pa:QTY fire-duration-s:QTY] {\n}\nfloors [id:TEXT member-id:TEXT span-m:QTY width-m:QTY joist-spacing-m:QTY ei-l-n-m2-per-m:NUM ei-b-n-m2-per-m:NUM mass-kg-per-m2:NUM damping-ratio:NUM permanent-load-pa:QTY imposed-load-pa:QTY psi-2:NUM] {\n}\ndiaphragms [id:TEXT kind:ENUM method:ENUM panel-width-m:QTY wall-height-m:QTY fastener-spacing-m:QTY panels:UINT fastener-capacity-n:QTY shear-ed-n:QTY hold-down-n:QTY diaphragm-force-n:QTY diaphragm-length-m:QTY shear-resistance-n-per-m:QTY] {\n}\ntrusses [id:TEXT kind:ENUM product:ENUM span-m:QTY height-m:QTY bays:UINT chord-width-m:QTY chord-depth-m:QTY web-width-m:QTY web-depth-m:QTY chord-force-n:QTY restraint-length-m:QTY bracing-capacity-n-per-m:QTY] {\n}\nbracings [id:TEXT kind:ENUM member-id:TEXT stabilised-count:UINT spacing-m:QTY length-m:QTY brace-width-m:QTY brace-depth-m:QTY compression-force-n:QTY resistance-n:QTY stiffness-n-per-m:QTY] {\n}\ndecks [id:TEXT lamination-product:ENUM bar-product:ENUM span-m:QTY deck-width-m:QTY deck-depth-m:QTY lamination-width-m:QTY bar-spacing-m:QTY bar-diameter-m:QTY plate-side-m:QTY initial-prestress-pa:QTY loss-relaxation:NUM loss-creep:NUM loss-moisture:NUM bar-resistance-pa:QTY shear-stress-pa:QTY compression-perpendicular-pa:QTY wheel-load-n:QTY wheel-contact-m:QTY] {\n}\n",
         "dialect": {
           "artifactKind": "s.norm-eurocode-materials.en1995",
           "standard": "1",
@@ -48505,7 +47731,7 @@
         }
       },
       {
-        "artifactJson": "semio norm.en1996.dsl v1\nannex=de masonry-class=class1 design-situation=persistent storeys=2 reliability-class=rc2\nwalls [id:TEXT label-en:TEXT label-de:TEXT wall-type:ENUM thickness-m:QTY height-m:QTY length-m:QTY support-sides:UINT openings:TABLE slab-bearing-depth-m:QTY eccentricity-top-m:QTY eccentricity-bottom-m:QTY unit-group:ENUM unit-material:ENUM f-b-pa:QTY unit-length-m:QTY unit-width-m:QTY unit-height-m:QTY mortar-type:ENUM mortar-class:ENUM mortar-strength-pa:QTY bed-joint-thickness-m:QTY reinforced:BOOL as-vertical-m2:QTY as-horizontal-m2:QTY f-yd-pa:QTY fire-rei-min:UINT exposure:ENUM mu:NUM density-kg-m3:NUM phi-infinity:NUM is-basement:BOOL load-cases:TABLE piers:TABLE lintels:TABLE ties:TABLE prestress:TABLE confined:TABLE flanges:TABLE bars:TABLE frost-class:ENUM cover-m:QTY deflection-limit:NUM soil-height-m:QTY soil-density-kg-m3:NUM isotherm-depth-m:QTY plan-x-m:QTY plan-y-m:QTY plan-angle-deg:NUM in-plane-shear-n:QTY in-plane-moment-nm:NUM bracing-system:ENUM diaphragm-stiffness-n-per-m:NUM web-spacing-m:QTY] {\n  wall-north \"North load-bearing wall\" \"Tragende Nordwand\" load-bearing 0.365m 2.75m 5m 4 [ ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=800Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 0m 0 0N 0 unreinforced 0 0m\n}\nplacements [id:TEXT x:NUM y:NUM z:NUM yaw:NUM] {\n}\ncases [id:TEXT label-en:TEXT label-de:TEXT entry-id:TEXT numbers:TABLE texts:TABLE] {\n}\nchases [id:TEXT wall-id:TEXT kind:ENUM x-m:QTY y-m:QTY width-m:QTY length-m:QTY depth-m:QTY] {\n  chase-1 wall-north vertical 3m 0.4m 0.05m 1.2m 0.02m\n}\nmovement-joints [id:TEXT wall-id:TEXT position-m:QTY] {\n}\n",
+        "artifactJson": "semio norm.en1996.dsl v1\nannex=de masonry-class=class1 design-situation=persistent storeys=2 reliability-class=rc2\nwalls [id:TEXT label-en:TEXT label-de:TEXT wall-type:ENUM thickness-m:QTY height-m:QTY length-m:QTY support-sides:UINT openings:TABLE slab-bearing-depth-m:QTY eccentricity-top-m:QTY eccentricity-bottom-m:QTY unit-group:ENUM unit-material:ENUM f-b-pa:QTY unit-length-m:QTY unit-width-m:QTY unit-height-m:QTY mortar-type:ENUM mortar-class:ENUM mortar-strength-pa:QTY bed-joint-thickness-m:QTY reinforced:BOOL as-vertical-m2:QTY as-horizontal-m2:QTY f-yd-pa:QTY fire-rei-min:UINT exposure:ENUM mu:NUM density-kg-m3:NUM phi-infinity:NUM is-basement:BOOL load-cases:TABLE piers:TABLE lintels:TABLE ties:TABLE prestress:TABLE confined:TABLE flanges:TABLE bars:TABLE frost-class:ENUM cover-m:QTY deflection-limit:NUM soil-height-m:QTY soil-density-kg-m3:NUM isotherm-depth-m:QTY plan-x-m:QTY plan-y-m:QTY plan-angle-deg:NUM in-plane-shear-n:QTY in-plane-moment-nm:NUM bracing-system:ENUM diaphragm-stiffness-n-per-m:NUM web-spacing-m:QTY] {\n  wall-north \"North load-bearing wall\" \"Tragende Nordwand\" load-bearing 0.365m 2.75m 5m 4 [ ] 0.24m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=800Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 0m 0 0N 0 unreinforced 0 0m\n}\nplacements [id:TEXT x:NUM y:NUM z:NUM yaw:NUM] {\n}\ncases [id:TEXT label-en:TEXT label-de:TEXT entry-id:TEXT numbers:TABLE texts:TABLE] {\n}\nchases [id:TEXT wall-id:TEXT kind:ENUM x-m:QTY y-m:QTY width-m:QTY length-m:QTY depth-m:QTY] {\n  chase-1 wall-north vertical 3m 0.4m 0.05m 1.2m 0.02m\n}\nmovement-joints [id:TEXT wall-id:TEXT position-m:QTY] {\n}\n",
         "dialect": {
           "artifactKind": "s.norm-eurocode-materials.en1996",
           "standard": "1",
@@ -48545,7 +47771,7 @@
         }
       },
       {
-        "artifactJson": "semio norm.en1996.dsl v1\nannex=de masonry-class=class1 design-situation=persistent storeys=2 reliability-class=rc2\nwalls [id:TEXT label-en:TEXT label-de:TEXT wall-type:ENUM thickness-m:QTY height-m:QTY length-m:QTY support-sides:UINT openings:TABLE slab-bearing-depth-m:QTY eccentricity-top-m:QTY eccentricity-bottom-m:QTY unit-group:ENUM unit-material:ENUM f-b-pa:QTY unit-length-m:QTY unit-width-m:QTY unit-height-m:QTY mortar-type:ENUM mortar-class:ENUM mortar-strength-pa:QTY bed-joint-thickness-m:QTY reinforced:BOOL as-vertical-m2:QTY as-horizontal-m2:QTY f-yd-pa:QTY fire-rei-min:UINT exposure:ENUM mu:NUM density-kg-m3:NUM phi-infinity:NUM is-basement:BOOL load-cases:TABLE piers:TABLE lintels:TABLE ties:TABLE prestress:TABLE confined:TABLE flanges:TABLE bars:TABLE frost-class:ENUM cover-m:QTY deflection-limit:NUM soil-height-m:QTY soil-density-kg-m3:NUM isotherm-depth-m:QTY plan-x-m:QTY plan-y-m:QTY plan-angle-deg:NUM in-plane-shear-n:QTY in-plane-moment-nm:NUM bracing-system:ENUM diaphragm-stiffness-n-per-m:NUM web-spacing-m:QTY] {\n  wall-north \"North load-bearing wall\" \"Tragende Nordwand\" load-bearing 0.365m 2.75m 5m 4 [ ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=800Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 0m 0 0N 0 unreinforced 0 0m\n}\nplacements [id:TEXT x:NUM y:NUM z:NUM yaw:NUM] {\n}\ncases [id:TEXT label-en:TEXT label-de:TEXT entry-id:TEXT numbers:TABLE texts:TABLE] {\n  case-m-44 \"Prestressed masonry\" \"Vorgespanntes Mauerwerk\" M-44 [ {id=a_m2 value=0.365} {id=ap_m2 value=0.00014} {id=e_pa value=6000000000} {id=ep_pa value=195000000000} {id=eps_cs value=0.0003} {id=fd_pa value=5957000} {id=fpk_pa value=1860000000} {id=fxk1_pa value=200000} {id=gamma_m value=1.5} {id=n_ed_n value=300000} {id=p0_n value=200000} {id=phi_inf value=1.5} {id=rho_relax value=0.025} {id=z_m3 value=0.06} ] [ ]\n  case-m-45 \"Anchorage of reinforcement bars\" \"Verankerung der Bewehrungsstäbe\" M-45 [ {id=diameter_m value=0.012} {id=fyd_pa value=435000000} {id=gamma_m value=1.5} {id=provided_m value=1} ] [ ]\n  case-m-95 \"Behaviour factor of masonry\" \"Verhaltensbeiwert Mauerwerk\" M-95 [ {id=k_diaphragm_n_m value=50000000} {id=q value=2} ] [ {id=system value=confined} ]\n}\nchases [id:TEXT wall-id:TEXT kind:ENUM x-m:QTY y-m:QTY width-m:QTY length-m:QTY depth-m:QTY] {\n}\nmovement-joints [id:TEXT wall-id:TEXT position-m:QTY] {\n}\n",
+        "artifactJson": "semio norm.en1996.dsl v1\nannex=de masonry-class=class1 design-situation=persistent storeys=2 reliability-class=rc2\nwalls [id:TEXT label-en:TEXT label-de:TEXT wall-type:ENUM thickness-m:QTY height-m:QTY length-m:QTY support-sides:UINT openings:TABLE slab-bearing-depth-m:QTY eccentricity-top-m:QTY eccentricity-bottom-m:QTY unit-group:ENUM unit-material:ENUM f-b-pa:QTY unit-length-m:QTY unit-width-m:QTY unit-height-m:QTY mortar-type:ENUM mortar-class:ENUM mortar-strength-pa:QTY bed-joint-thickness-m:QTY reinforced:BOOL as-vertical-m2:QTY as-horizontal-m2:QTY f-yd-pa:QTY fire-rei-min:UINT exposure:ENUM mu:NUM density-kg-m3:NUM phi-infinity:NUM is-basement:BOOL load-cases:TABLE piers:TABLE lintels:TABLE ties:TABLE prestress:TABLE confined:TABLE flanges:TABLE bars:TABLE frost-class:ENUM cover-m:QTY deflection-limit:NUM soil-height-m:QTY soil-density-kg-m3:NUM isotherm-depth-m:QTY plan-x-m:QTY plan-y-m:QTY plan-angle-deg:NUM in-plane-shear-n:QTY in-plane-moment-nm:NUM bracing-system:ENUM diaphragm-stiffness-n-per-m:NUM web-spacing-m:QTY] {\n  wall-north \"North load-bearing wall\" \"Tragende Nordwand\" load-bearing 0.365m 2.75m 5m 4 [ ] 0.24m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=800Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 0m 0 0N 0 unreinforced 0 0m\n}\nplacements [id:TEXT x:NUM y:NUM z:NUM yaw:NUM] {\n}\ncases [id:TEXT label-en:TEXT label-de:TEXT entry-id:TEXT numbers:TABLE texts:TABLE] {\n  case-m-44 \"Prestressed masonry\" \"Vorgespanntes Mauerwerk\" M-44 [ {id=a_m2 value=0.365} {id=ap_m2 value=0.00014} {id=e_pa value=6000000000} {id=ep_pa value=195000000000} {id=eps_cs value=0.0003} {id=fd_pa value=5957000} {id=fpk_pa value=1860000000} {id=fxk1_pa value=200000} {id=gamma_m value=1.5} {id=n_ed_n value=300000} {id=p0_n value=200000} {id=phi_inf value=1.5} {id=rho_relax value=0.025} {id=z_m3 value=0.06} ] [ ]\n  case-m-45 \"Anchorage of reinforcement bars\" \"Verankerung der Bewehrungsstäbe\" M-45 [ {id=diameter_m value=0.012} {id=fyd_pa value=435000000} {id=gamma_m value=1.5} {id=provided_m value=1} ] [ ]\n  case-m-95 \"Behaviour factor of masonry\" \"Verhaltensbeiwert Mauerwerk\" M-95 [ {id=k_diaphragm_n_m value=50000000} {id=q value=2} ] [ {id=system value=confined} ]\n}\nchases [id:TEXT wall-id:TEXT kind:ENUM x-m:QTY y-m:QTY width-m:QTY length-m:QTY depth-m:QTY] {\n}\nmovement-joints [id:TEXT wall-id:TEXT position-m:QTY] {\n}\n",
         "dialect": {
           "artifactKind": "s.norm-eurocode-materials.en1996",
           "standard": "1",
@@ -48565,7 +47791,7 @@
         }
       },
       {
-        "artifactJson": "semio norm.en1996.dsl v1\nannex=de masonry-class=class1 design-situation=persistent storeys=2 reliability-class=rc2\nwalls [id:TEXT label-en:TEXT label-de:TEXT wall-type:ENUM thickness-m:QTY height-m:QTY length-m:QTY support-sides:UINT openings:TABLE slab-bearing-depth-m:QTY eccentricity-top-m:QTY eccentricity-bottom-m:QTY unit-group:ENUM unit-material:ENUM f-b-pa:QTY unit-length-m:QTY unit-width-m:QTY unit-height-m:QTY mortar-type:ENUM mortar-class:ENUM mortar-strength-pa:QTY bed-joint-thickness-m:QTY reinforced:BOOL as-vertical-m2:QTY as-horizontal-m2:QTY f-yd-pa:QTY fire-rei-min:UINT exposure:ENUM mu:NUM density-kg-m3:NUM phi-infinity:NUM is-basement:BOOL load-cases:TABLE piers:TABLE lintels:TABLE ties:TABLE prestress:TABLE confined:TABLE flanges:TABLE bars:TABLE frost-class:ENUM cover-m:QTY deflection-limit:NUM soil-height-m:QTY soil-density-kg-m3:NUM isotherm-depth-m:QTY plan-x-m:QTY plan-y-m:QTY plan-angle-deg:NUM in-plane-shear-n:QTY in-plane-moment-nm:NUM bracing-system:ENUM diaphragm-stiffness-n-per-m:NUM web-spacing-m:QTY] {\n  wall-concentrated \"Wall with concentrated beam load\" \"Wand mit Einzellast aus Träger\" load-bearing 0.365m 2.75m 5m 4 [ ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } {id=seismic design-situation=seismic imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 0m 0 0N 0 unreinforced 0 0m\n  wall-slender-ok \"Slender braced wall\" \"Schlanke ausgesteifte Wand\" load-bearing 0.3m 3m 4m 2 [ ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.3m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 3m 0 0N 0 unreinforced 0 0m\n  wall-a \"Reinforced wall with window\" \"Bewehrte Wand mit Fenster\" shear 0.365m 2.75m 5m 4 [ {id=win-1 width-m=1.2m height-m=1.4m sill-height-m=0.9m position-m=0.8m} ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ {id=lintel-1 position-m=0.6m span-m=1.4m depth-m=0.25m bearing-length-m=0.25m} ] [ ] [ ] [ ] [ ] [ {id=bar-shear kind=shear diameter-m=0.008m length-m=0.5m spacing-m=0.4m} ] exempt 0.03m 250 0m 1800 0m 0m 6m 0 0N 0 reinforced 1000000000000 0m\n  wall-b \"Second bracing wall\" \"Zweite Aussteifungswand\" shear 0.365m 2.75m 4m 4 [ ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 9m 0 0N 0 reinforced 1000000000000 0m\n  wall-confined \"Confined shear wall with piers and prestress\" \"Eingefasste Schubwand mit Pfeilern und Vorspannung\" shear 0.365m 2.75m 4m 4 [ ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ {id=pier-1 position-m=0m width-m=0.9m} {id=pier-2 position-m=2.7m width-m=0.9m} ] [ ] [ {id=tie-1 kind=anchor position-m=1m level-m=2.75m capacity-n=5000N} {id=tie-3 kind=anchor position-m=3m level-m=2.75m capacity-n=5000N} {id=tie-2 kind=ring-tie position-m=2m level-m=2.75m capacity-n=40000N} ] [ {id=ps-1 force-n=60000N area-m2=0.0004m2 f-pk-pa=1770000000Pa position-m=2m eccentricity-m=0.05m loss-ratio=0.15} ] [ {id=conf-1 position-m=0.5m width-m=0.25m depth-m=0.3m as-m2=0.000804m2} ] [ {id=fl-1 length-m=0.9m thickness-m=0.365m position-m=4m} ] [ ] exempt 0.03m 250 1m 1800 0m 0m 12m 0 20000N 30000 confined 5000000000 0m\n}\nplacements [id:TEXT x:NUM y:NUM z:NUM yaw:NUM] {\n  place-wall-concentrated 0 0 0 0\n  place-wall-slender-ok 8 0 0 0\n  place-wall-a 16 0 0 0\n  place-wall-b 24 0 0 0\n  place-wall-confined 32 0 0 0\n}\ncases [id:TEXT label-en:TEXT label-de:TEXT entry-id:TEXT numbers:TABLE texts:TABLE] {\n  case-m-44 \"Prestressed masonry\" \"Vorgespanntes Mauerwerk\" M-44 [ {id=a_m2 value=0.365} {id=ap_m2 value=0.00014} {id=e_pa value=6000000000} {id=ep_pa value=195000000000} {id=eps_cs value=0.0003} {id=fd_pa value=5957000} {id=fpk_pa value=1860000000} {id=fxk1_pa value=200000} {id=gamma_m value=1.5} {id=n_ed_n value=300000} {id=p0_n value=190000} {id=phi_inf value=1.5} {id=rho_relax value=0.025} {id=z_m3 value=0.06} ] [ ]\n  case-m-45 \"Anchorage of reinforcement bars\" \"Verankerung der Bewehrungsstäbe\" M-45 [ {id=diameter_m value=0.012} {id=fyd_pa value=435000000} {id=gamma_m value=1.5} {id=provided_m value=1} ] [ ]\n  case-m-95 \"Behaviour factor of masonry\" \"Verhaltensbeiwert Mauerwerk\" M-95 [ {id=k_diaphragm_n_m value=50000000} {id=q value=2} ] [ {id=system value=confined} ]\n}\nchases [id:TEXT wall-id:TEXT kind:ENUM x-m:QTY y-m:QTY width-m:QTY length-m:QTY depth-m:QTY] {\n  chase-1 wall-a vertical 3m 0.4m 0.05m 1.2m 0.02m\n}\nmovement-joints [id:TEXT wall-id:TEXT position-m:QTY] {\n  joint-1 wall-a 2.5m\n}\n",
+        "artifactJson": "semio norm.en1996.dsl v1\nannex=de masonry-class=class1 design-situation=persistent storeys=2 reliability-class=rc2\nwalls [id:TEXT label-en:TEXT label-de:TEXT wall-type:ENUM thickness-m:QTY height-m:QTY length-m:QTY support-sides:UINT openings:TABLE slab-bearing-depth-m:QTY eccentricity-top-m:QTY eccentricity-bottom-m:QTY unit-group:ENUM unit-material:ENUM f-b-pa:QTY unit-length-m:QTY unit-width-m:QTY unit-height-m:QTY mortar-type:ENUM mortar-class:ENUM mortar-strength-pa:QTY bed-joint-thickness-m:QTY reinforced:BOOL as-vertical-m2:QTY as-horizontal-m2:QTY f-yd-pa:QTY fire-rei-min:UINT exposure:ENUM mu:NUM density-kg-m3:NUM phi-infinity:NUM is-basement:BOOL load-cases:TABLE piers:TABLE lintels:TABLE ties:TABLE prestress:TABLE confined:TABLE flanges:TABLE bars:TABLE frost-class:ENUM cover-m:QTY deflection-limit:NUM soil-height-m:QTY soil-density-kg-m3:NUM isotherm-depth-m:QTY plan-x-m:QTY plan-y-m:QTY plan-angle-deg:NUM in-plane-shear-n:QTY in-plane-moment-nm:NUM bracing-system:ENUM diaphragm-stiffness-n-per-m:NUM web-spacing-m:QTY] {\n  wall-concentrated \"Wall with concentrated beam load\" \"Wand mit Einzellast aus Träger\" load-bearing 0.365m 2.75m 5m 4 [ ] 0.24m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } {id=seismic design-situation=seismic imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 0m 0 0N 0 unreinforced 0 0m\n  wall-slender-ok \"Slender braced wall\" \"Schlanke ausgesteifte Wand\" load-bearing 0.3m 3m 4m 2 [ ] 0.3m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.3m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 3m 0 0N 0 unreinforced 0 0m\n  wall-a \"Reinforced wall with window\" \"Bewehrte Wand mit Fenster\" shear 0.365m 2.75m 5m 4 [ {id=win-1 width-m=1.2m height-m=1.4m sill-height-m=0.9m position-m=0.8m} ] 0.24m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ {id=lintel-1 position-m=0.6m span-m=1.4m depth-m=0.25m bearing-length-m=0.25m} ] [ ] [ ] [ ] [ ] [ {id=bar-shear kind=shear diameter-m=0.008m length-m=0.5m spacing-m=0.4m} ] exempt 0.03m 250 0m 1800 0m 0m 6m 0 0N 0 reinforced 1000000000000 0m\n  wall-b \"Second bracing wall\" \"Zweite Aussteifungswand\" shear 0.365m 2.75m 4m 4 [ ] 0.24m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 9m 0 0N 0 reinforced 1000000000000 0m\n  wall-confined \"Confined shear wall with piers and prestress\" \"Eingefasste Schubwand mit Pfeilern und Vorspannung\" shear 0.365m 2.75m 4m 4 [ ] 0.24m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ {id=pier-1 position-m=0m width-m=0.9m} {id=pier-2 position-m=2.7m width-m=0.9m} ] [ ] [ {id=tie-1 kind=anchor position-m=1m level-m=2.75m capacity-n=5000N} {id=tie-3 kind=anchor position-m=3m level-m=2.75m capacity-n=5000N} {id=tie-2 kind=ring-tie position-m=2m level-m=2.75m capacity-n=40000N} ] [ {id=ps-1 force-n=60000N area-m2=0.0004m2 f-pk-pa=1770000000Pa position-m=2m eccentricity-m=0.05m loss-ratio=0.15} ] [ {id=conf-1 position-m=0.5m width-m=0.25m depth-m=0.3m as-m2=0.000804m2} ] [ {id=fl-1 length-m=0.9m thickness-m=0.365m position-m=4m} ] [ ] exempt 0.03m 250 1m 1800 0m 0m 12m 0 20000N 30000 confined 5000000000 0m\n}\nplacements [id:TEXT x:NUM y:NUM z:NUM yaw:NUM] {\n  place-wall-concentrated 0 0 0 0\n  place-wall-slender-ok 8 0 0 0\n  place-wall-a 16 0 0 0\n  place-wall-b 24 0 0 0\n  place-wall-confined 32 0 0 0\n}\ncases [id:TEXT label-en:TEXT label-de:TEXT entry-id:TEXT numbers:TABLE texts:TABLE] {\n  case-m-44 \"Prestressed masonry\" \"Vorgespanntes Mauerwerk\" M-44 [ {id=a_m2 value=0.365} {id=ap_m2 value=0.00014} {id=e_pa value=6000000000} {id=ep_pa value=195000000000} {id=eps_cs value=0.0003} {id=fd_pa value=5957000} {id=fpk_pa value=1860000000} {id=fxk1_pa value=200000} {id=gamma_m value=1.5} {id=n_ed_n value=300000} {id=p0_n value=190000} {id=phi_inf value=1.5} {id=rho_relax value=0.025} {id=z_m3 value=0.06} ] [ ]\n  case-m-45 \"Anchorage of reinforcement bars\" \"Verankerung der Bewehrungsstäbe\" M-45 [ {id=diameter_m value=0.012} {id=fyd_pa value=435000000} {id=gamma_m value=1.5} {id=provided_m value=1} ] [ ]\n  case-m-95 \"Behaviour factor of masonry\" \"Verhaltensbeiwert Mauerwerk\" M-95 [ {id=k_diaphragm_n_m value=50000000} {id=q value=2} ] [ {id=system value=confined} ]\n}\nchases [id:TEXT wall-id:TEXT kind:ENUM x-m:QTY y-m:QTY width-m:QTY length-m:QTY depth-m:QTY] {\n  chase-1 wall-a vertical 3m 0.4m 0.05m 1.2m 0.02m\n}\nmovement-joints [id:TEXT wall-id:TEXT position-m:QTY] {\n  joint-1 wall-a 2.5m\n}\n",
         "dialect": {
           "artifactKind": "s.norm-eurocode-materials.en1996",
           "standard": "1",
@@ -48585,7 +47811,7 @@
         }
       },
       {
-        "artifactJson": "semio norm.en1996.dsl v1\nannex=de masonry-class=class1 design-situation=persistent storeys=2 reliability-class=rc2\nwalls [id:TEXT label-en:TEXT label-de:TEXT wall-type:ENUM thickness-m:QTY height-m:QTY length-m:QTY support-sides:UINT openings:TABLE slab-bearing-depth-m:QTY eccentricity-top-m:QTY eccentricity-bottom-m:QTY unit-group:ENUM unit-material:ENUM f-b-pa:QTY unit-length-m:QTY unit-width-m:QTY unit-height-m:QTY mortar-type:ENUM mortar-class:ENUM mortar-strength-pa:QTY bed-joint-thickness-m:QTY reinforced:BOOL as-vertical-m2:QTY as-horizontal-m2:QTY f-yd-pa:QTY fire-rei-min:UINT exposure:ENUM mu:NUM density-kg-m3:NUM phi-infinity:NUM is-basement:BOOL load-cases:TABLE piers:TABLE lintels:TABLE ties:TABLE prestress:TABLE confined:TABLE flanges:TABLE bars:TABLE frost-class:ENUM cover-m:QTY deflection-limit:NUM soil-height-m:QTY soil-density-kg-m3:NUM isotherm-depth-m:QTY plan-x-m:QTY plan-y-m:QTY plan-angle-deg:NUM in-plane-shear-n:QTY in-plane-moment-nm:NUM bracing-system:ENUM diaphragm-stiffness-n-per-m:NUM web-spacing-m:QTY] {\n  wall-concentrated \"Wall with concentrated beam load\" \"Wand mit Einzellast aus Träger\" load-bearing 0.365m 2.75m 5m 4 [ ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } {id=seismic design-situation=seismic imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 0m 0 0N 0 unreinforced 0 0m\n  wall-slender-ok \"Slender braced wall\" \"Schlanke ausgesteifte Wand\" load-bearing 0.3m 3m 4m 2 [ ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.3m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 3m 0 0N 0 unreinforced 0 0m\n  wall-a \"Reinforced wall with window\" \"Bewehrte Wand mit Fenster\" shear 0.365m 2.75m 5m 4 [ {id=win-1 width-m=1.2m height-m=1.4m sill-height-m=0.9m position-m=0.8m} ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ {id=lintel-1 position-m=0.6m span-m=1.4m depth-m=0.25m bearing-length-m=0.25m} ] [ ] [ ] [ ] [ ] [ {id=bar-shear kind=shear diameter-m=0.008m length-m=0.5m spacing-m=0.4m} ] exempt 0.03m 250 0m 1800 0m 0m 6m 0 0N 0 reinforced 1000000000000 0m\n  wall-b \"Second bracing wall\" \"Zweite Aussteifungswand\" shear 0.365m 2.75m 4m 4 [ ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 9m 0 0N 0 reinforced 1000000000000 0m\n  wall-confined \"Confined shear wall with piers and prestress\" \"Eingefasste Schubwand mit Pfeilern und Vorspannung\" shear 0.365m 2.75m 4m 4 [ ] 0.12m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ {id=pier-1 position-m=0m width-m=0.9m} {id=pier-2 position-m=2.7m width-m=0.9m} ] [ ] [ {id=tie-1 kind=anchor position-m=1m level-m=2.75m capacity-n=5000N} {id=tie-3 kind=anchor position-m=3m level-m=2.75m capacity-n=5000N} {id=tie-2 kind=ring-tie position-m=2m level-m=2.75m capacity-n=40000N} ] [ {id=ps-1 force-n=60000N area-m2=0.0004m2 f-pk-pa=1770000000Pa position-m=2m eccentricity-m=0.05m loss-ratio=0.15} ] [ {id=conf-1 position-m=0.5m width-m=0.25m depth-m=0.3m as-m2=0.000804m2} ] [ {id=fl-1 length-m=0.9m thickness-m=0.365m position-m=4m} ] [ ] exempt 0.03m 250 1m 1800 0m 0m 12m 0 20000N 30000 confined 5000000000 0m\n}\nplacements [id:TEXT x:NUM y:NUM z:NUM yaw:NUM] {\n  place-wall-concentrated 0 0 0 0\n  place-wall-slender-ok 8 0 0 0\n  place-wall-a 16 0 0 0\n  place-wall-b 24 0 0 0\n  place-wall-confined 32 0 0 0\n}\ncases [id:TEXT label-en:TEXT label-de:TEXT entry-id:TEXT numbers:TABLE texts:TABLE] {\n  case-m-44 \"Prestressed masonry\" \"Vorgespanntes Mauerwerk\" M-44 [ {id=a_m2 value=0.365} {id=ap_m2 value=0.00014} {id=e_pa value=6000000000} {id=ep_pa value=195000000000} {id=eps_cs value=0.0003} {id=fd_pa value=5957000} {id=fpk_pa value=1860000000} {id=fxk1_pa value=200000} {id=gamma_m value=1.5} {id=n_ed_n value=300000} {id=p0_n value=190000} {id=phi_inf value=1.5} {id=rho_relax value=0.025} {id=z_m3 value=0.06} ] [ ]\n  case-m-45 \"Anchorage of reinforcement bars\" \"Verankerung der Bewehrungsstäbe\" M-45 [ {id=diameter_m value=0.012} {id=fyd_pa value=435000000} {id=gamma_m value=1.5} {id=provided_m value=1} ] [ ]\n  case-m-95 \"Behaviour factor of masonry\" \"Verhaltensbeiwert Mauerwerk\" M-95 [ {id=k_diaphragm_n_m value=50000000} {id=q value=2} ] [ {id=system value=confined} ]\n}\nchases [id:TEXT wall-id:TEXT kind:ENUM x-m:QTY y-m:QTY width-m:QTY length-m:QTY depth-m:QTY] {\n  chase-1 wall-a vertical 3m 0.4m 0.05m 1.2m 0.02m\n}\nmovement-joints [id:TEXT wall-id:TEXT position-m:QTY] {\n  joint-1 wall-a 2.5m\n}\n",
+        "artifactJson": "semio norm.en1996.dsl v1\nannex=de masonry-class=class1 design-situation=persistent storeys=2 reliability-class=rc2\nwalls [id:TEXT label-en:TEXT label-de:TEXT wall-type:ENUM thickness-m:QTY height-m:QTY length-m:QTY support-sides:UINT openings:TABLE slab-bearing-depth-m:QTY eccentricity-top-m:QTY eccentricity-bottom-m:QTY unit-group:ENUM unit-material:ENUM f-b-pa:QTY unit-length-m:QTY unit-width-m:QTY unit-height-m:QTY mortar-type:ENUM mortar-class:ENUM mortar-strength-pa:QTY bed-joint-thickness-m:QTY reinforced:BOOL as-vertical-m2:QTY as-horizontal-m2:QTY f-yd-pa:QTY fire-rei-min:UINT exposure:ENUM mu:NUM density-kg-m3:NUM phi-infinity:NUM is-basement:BOOL load-cases:TABLE piers:TABLE lintels:TABLE ties:TABLE prestress:TABLE confined:TABLE flanges:TABLE bars:TABLE frost-class:ENUM cover-m:QTY deflection-limit:NUM soil-height-m:QTY soil-density-kg-m3:NUM isotherm-depth-m:QTY plan-x-m:QTY plan-y-m:QTY plan-angle-deg:NUM in-plane-shear-n:QTY in-plane-moment-nm:NUM bracing-system:ENUM diaphragm-stiffness-n-per-m:NUM web-spacing-m:QTY] {\n  wall-concentrated \"Wall with concentrated beam load\" \"Wand mit Einzellast aus Träger\" load-bearing 0.365m 2.75m 5m 4 [ ] 0.24m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } {id=seismic design-situation=seismic imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 0m 0 0N 0 unreinforced 0 0m\n  wall-slender-ok \"Slender braced wall\" \"Schlanke ausgesteifte Wand\" load-bearing 0.3m 3m 4m 2 [ ] 0.3m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.3m 0.113m general-purpose m10 10000000Pa 0.012m false 0m2 0m2 0Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 3m 0 0N 0 unreinforced 0 0m\n  wall-a \"Reinforced wall with window\" \"Bewehrte Wand mit Fenster\" shear 0.365m 2.75m 5m 4 [ {id=win-1 width-m=1.2m height-m=1.4m sill-height-m=0.9m position-m=0.8m} ] 0.24m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ {id=lintel-1 position-m=0.6m span-m=1.4m depth-m=0.25m bearing-length-m=0.25m} ] [ ] [ ] [ ] [ ] [ {id=bar-shear kind=shear diameter-m=0.008m length-m=0.5m spacing-m=0.4m} ] exempt 0.03m 250 0m 1800 0m 0m 6m 0 0N 0 reinforced 1000000000000 0m\n  wall-b \"Second bracing wall\" \"Zweite Aussteifungswand\" shear 0.365m 2.75m 4m 4 [ ] 0.24m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] exempt 0.03m 250 0m 1800 0m 0m 9m 0 0N 0 reinforced 1000000000000 0m\n  wall-confined \"Confined shear wall with piers and prestress\" \"Eingefasste Schubwand mit Pfeilern und Vorspannung\" shear 0.365m 2.75m 4m 4 [ ] 0.24m 0.02m 0.015m group1 clay 20000000Pa 0.24m 0.365m 0.113m general-purpose m10 10000000Pa 0.012m true 0.001m2 0.0004m2 435000000Pa 90 mx1 0.4 1800 1.5 false [ {id=ulsinz design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=0Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=0N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-B 35000N 0.04m2 0.2m 0m 1m permanent\n  }\n  } {id=uls-snow design-situation=persistent imposed-category=a g-k-slab-n=120000N q-k-imposed-pa=2000Pa tributary-area-m2=12.5m2 slab-span-m=4.5m q-k-snow-pa=1000Pa q-p-wind-pa=600Pa c-pe=0.8 h-k-earth-n=15000N\n  concentrated [id:TEXT force-n:QTY bearing-area-m2:QTY bearing-length-m:QTY distance-a1-m:QTY position-m:QTY action:ENUM] {\n    beam-C 60000N 0.04m2 0.2m 0.5m 1m permanent\n  }\n  } ] [ {id=pier-1 position-m=0m width-m=0.9m} {id=pier-2 position-m=2.7m width-m=0.9m} ] [ ] [ {id=tie-1 kind=anchor position-m=1m level-m=2.75m capacity-n=5000N} {id=tie-3 kind=anchor position-m=3m level-m=2.75m capacity-n=5000N} {id=tie-2 kind=ring-tie position-m=2m level-m=2.75m capacity-n=40000N} ] [ {id=ps-1 force-n=60000N area-m2=0.0004m2 f-pk-pa=1770000000Pa position-m=2m eccentricity-m=0.05m loss-ratio=0.15} ] [ {id=conf-1 position-m=0.5m width-m=0.25m depth-m=0.3m as-m2=0.000804m2} ] [ {id=fl-1 length-m=0.9m thickness-m=0.365m position-m=4m} ] [ ] exempt 0.03m 250 1m 1800 0m 0m 12m 0 20000N 30000 confined 5000000000 0m\n}\nplacements [id:TEXT x:NUM y:NUM z:NUM yaw:NUM] {\n  place-wall-concentrated 0 0 0 0\n  place-wall-slender-ok 8 0 0 0\n  place-wall-a 16 0 0 0\n  place-wall-b 24 0 0 0\n  place-wall-confined 32 0 0 0\n}\ncases [id:TEXT label-en:TEXT label-de:TEXT entry-id:TEXT numbers:TABLE texts:TABLE] {\n  case-m-44 \"Prestressed masonry\" \"Vorgespanntes Mauerwerk\" M-44 [ {id=a_m2 value=0.365} {id=ap_m2 value=0.00014} {id=e_pa value=6000000000} {id=ep_pa value=195000000000} {id=eps_cs value=0.0003} {id=fd_pa value=5957000} {id=fpk_pa value=1860000000} {id=fxk1_pa value=200000} {id=gamma_m value=1.5} {id=n_ed_n value=300000} {id=p0_n value=190000} {id=phi_inf value=1.5} {id=rho_relax value=0.025} {id=z_m3 value=0.06} ] [ ]\n  case-m-45 \"Anchorage of reinforcement bars\" \"Verankerung der Bewehrungsstäbe\" M-45 [ {id=diameter_m value=0.012} {id=fyd_pa value=435000000} {id=gamma_m value=1.5} {id=provided_m value=1} ] [ ]\n  case-m-95 \"Behaviour factor of masonry\" \"Verhaltensbeiwert Mauerwerk\" M-95 [ {id=k_diaphragm_n_m value=50000000} {id=q value=2} ] [ {id=system value=confined} ]\n}\nchases [id:TEXT wall-id:TEXT kind:ENUM x-m:QTY y-m:QTY width-m:QTY length-m:QTY depth-m:QTY] {\n  chase-1 wall-a vertical 3m 0.4m 0.05m 1.2m 0.02m\n}\nmovement-joints [id:TEXT wall-id:TEXT position-m:QTY] {\n  joint-1 wall-a 2.5m\n}\n",
         "dialect": {
           "artifactKind": "s.norm-eurocode-materials.en1996",
           "standard": "1",

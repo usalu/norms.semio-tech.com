@@ -3573,10 +3573,22 @@
             "componentKind": "norm",
             "dimension": "data",
             "exportFormats": [],
-            "exportStdioKinds": [],
+            "exportStdioKinds": [
+              "stdio.csv",
+              "stdio.docx",
+              "stdio.json",
+              "stdio.pdf",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "id": "computation.norm.din18599",
             "importFormats": [],
-            "importStdioKinds": [],
+            "importStdioKinds": [
+              "stdio.csv",
+              "stdio.json",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "label": {
               "native": {
                 "de": "DIN V 18599",
@@ -7799,51 +7811,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -8035,51 +8002,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -9025,51 +8947,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -13732,51 +13609,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -13968,51 +13800,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -14958,51 +14745,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {

@@ -362,6 +362,105 @@ function settleSuccession(msg) {
 // handed over from another worker, or compiles it from the streamed response once. The page learns
 // every hold so it can seed later activations on other workers, and a closed activation releases its
 // holds, so the module and every closure of its instance become collectable.
+function createTransientCoreCacheV1(origin, storage) {
+  const eligible = (url) => {
+    try {
+      const parsed = new URL(url);
+      return parsed.origin === origin && parsed.pathname.endsWith(".wasm.gz.bin") && parsed.searchParams.has("v") && !parsed.searchParams.has("h");
+    } catch {
+      return !1;
+    }
+  }, bounded = async (work, fallback) => {
+    let timer;
+    try {
+      return await Promise.race([work, new Promise((resolve) => {
+        timer = setTimeout(() => resolve(fallback), 5000);
+      })]);
+    } finally {
+      if (timer !== void 0)
+        clearTimeout(timer);
+    }
+  }, open = async () => {
+    try {
+      const available = storage ?? globalThis.caches;
+      return available ? await bounded(available.open("semio-transient-gzip-cores-v1"), null) : null;
+    } catch {
+      return null;
+    }
+  };
+  return { read: async (url) => {
+    if (!eligible(url))
+      return;
+    try {
+      const cache = await open(), response = cache ? await bounded(cache.match(url), void 0) : void 0;
+      if (!response)
+        return;
+      if (Number(response.headers.get("x-semio-expires")) > Date.now())
+        return response;
+      if (cache)
+        await bounded(cache.delete(url), !1);
+    } catch {}
+    return;
+  }, write: async (url, response, signal, progress) => {
+    if (!eligible(url) || !response.ok || !response.body)
+      return !1;
+    const cache = await open();
+    if (!cache)
+      return !1;
+    signal.throwIfAborted();
+    (async () => {
+      try {
+        for (const key of await cache.keys()) {
+          const entry = await cache.match(key);
+          if (entry && Number(entry.headers.get("x-semio-expires")) <= Date.now())
+            await cache.delete(key);
+        }
+      } catch {}
+    })();
+    const abort = new AbortController;
+    let timer = setTimeout(() => abort.abort(), 30000);
+    const reset = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => abort.abort(), 30000);
+    }, combined = AbortSignal.any([signal, abort.signal]);
+    try {
+      const stream = response.body.pipeThrough(new TransformStream({ transform(chunk, controller) {
+        if (!combined.aborted) {
+          reset();
+          progress(chunk.byteLength);
+          controller.enqueue(chunk);
+        }
+      } }), { signal: combined }), written = cache.put(url, new Response(stream, { headers: { "content-type": "application/octet-stream", "x-semio-expires": String(Date.now() + 1800000) } })).then(() => !0, () => !1);
+      written.then((success) => {
+        if (success && combined.aborted)
+          cache.delete(url).catch(() => {
+            return;
+          });
+      });
+      const stopped = new Promise((resolve) => {
+        if (combined.aborted)
+          resolve(!1);
+        else
+          combined.addEventListener("abort", () => resolve(!1), { once: !0 });
+      }), result = await Promise.race([written, stopped]);
+      signal.throwIfAborted();
+      if (!result)
+        abort.abort();
+      return result;
+    } finally {
+      clearTimeout(timer);
+    }
+  }, remove: async (url) => {
+    if (!eligible(url))
+      return;
+    try {
+      const cache = await open();
+      if (cache)
+        await bounded(cache.delete(url), !1);
+    } catch {}
+  } };
+}
+const transientCores = createTransientCoreCacheV1(self.location.origin);
 class ShardCoreModules {
   compile;
   entries = new Map;
@@ -409,7 +508,7 @@ class ShardCoreModules {
   }
 }
 const coreModules = new ShardCoreModules(async (url) => {
-  const response = await fetch(url);
+  const response = (await transientCores.read(url)) ?? await fetch(url);
   if (!new URL(url).pathname.endsWith(".wasm.gz.bin")) return WebAssembly.compileStreaming(response);
   if (!response.ok || !response.body) throw new Error("Component core fetch failed (" + response.status + "): " + url);
   const bytes = response.body.pipeThrough(new DecompressionStream("gzip"));
@@ -513,6 +612,15 @@ function spliceInstanceOpenAssets(entry, events) {
 // so the same events replay on the next tick and the open continues. Native `ShardLoop::pump` has
 // always re-granted these; without this the browser reported the identical verdict as a worker fault
 // and `onActorTrap` killed the actor on its very first step (ticket 26/09/09, boot #6).
+const isGuestTrap = function isGuestTrapV1(error) {
+  let value = error;
+  for (let depth = 0;value && typeof value === "object" && depth < 8; depth += 1) {
+    if (value.constructor?.name === "RuntimeError")
+      return !0;
+    value = value.cause;
+  }
+  return !1;
+};
 const LIFECYCLE_TURN_EVENT_KINDS = ["instance-open", "instance-close", "instance-lifecycle-ack"];
 const REACTOR_TURN_DEADLINE_CODE = "plugin.reactor-turn-deadline";
 
@@ -777,6 +885,10 @@ self.addEventListener("message", async (event) => {
       : undefined;
     if (terminalActor) requestActor.terminalPoll = true;
     replyError(requestId, error, msg.events, retryableLifecycle, terminalActor);
+    if ((terminalActor || isGuestTrap(error) || (!requestActor?.disposeRequested && requestActor?.api.originalSource?.nativeRefusal !== undefined)) && requestActor && actors.get(actorId) === requestActor && !requestActor.trapped) {
+      requestActor.trapped = true;
+      self.postMessage({ kind: "trap", actorId, activationGeneration: requestActor.activationGeneration, message: String(error.message) });
+    }
     const traced = actors.get(actorId);
     if (!retryableLifecycle && typeof traced?.api?.guestTrace === "function") {
       const trace = traced.api.guestTrace();

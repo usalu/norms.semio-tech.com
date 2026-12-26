@@ -4086,10 +4086,22 @@
             "componentKind": "norm",
             "dimension": "data",
             "exportFormats": [],
-            "exportStdioKinds": [],
+            "exportStdioKinds": [
+              "stdio.csv",
+              "stdio.docx",
+              "stdio.json",
+              "stdio.pdf",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "id": "computation.norm.din4108",
             "importFormats": [],
-            "importStdioKinds": [],
+            "importStdioKinds": [
+              "stdio.csv",
+              "stdio.json",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "label": {
               "native": {
                 "de": "DIN 4108",
@@ -8468,51 +8480,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -8704,51 +8671,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -9694,51 +9616,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -14505,51 +14382,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -14741,51 +14573,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -15731,51 +15518,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -24169,51 +23911,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -24405,51 +24102,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -25395,51 +25047,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -30056,51 +29663,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -30292,51 +29854,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -31282,51 +30799,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -35510,10 +34982,22 @@
             "componentKind": "norm",
             "dimension": "data",
             "exportFormats": [],
-            "exportStdioKinds": [],
+            "exportStdioKinds": [
+              "stdio.csv",
+              "stdio.docx",
+              "stdio.json",
+              "stdio.pdf",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "id": "computation.norm.iso16757",
             "importFormats": [],
-            "importStdioKinds": [],
+            "importStdioKinds": [
+              "stdio.csv",
+              "stdio.json",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "label": {
               "native": {
                 "de": "ISO 16757",
@@ -37685,6 +37169,19 @@
               "reuse": {
                 "de": "Der STEP-Download konnte nicht gestartet werden. Im Geometriefenster erneut versuchen.",
                 "en": "The STEP download could not be started. Try again from the geometry window."
+              }
+            }
+          },
+          {
+            "code": "norm.iso16757.step-failed",
+            "label": {
+              "native": {
+                "de": "Die STEP-Datei konnte nicht geschrieben werden, daher wurde nichts heruntergeladen. Den Download erneut starten.",
+                "en": "The STEP file could not be written, so nothing was downloaded. Start the download again."
+              },
+              "reuse": {
+                "de": "Die STEP-Datei konnte nicht geschrieben werden, daher wurde nichts heruntergeladen. Den Download erneut starten.",
+                "en": "The STEP file could not be written, so nothing was downloaded. Start the download again."
               }
             }
           },
@@ -40648,51 +40145,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -40884,51 +40336,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -41874,51 +41281,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -46647,51 +46009,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -46883,51 +46200,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -47873,51 +47145,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -52101,10 +51328,22 @@
             "componentKind": "norm",
             "dimension": "data",
             "exportFormats": [],
-            "exportStdioKinds": [],
+            "exportStdioKinds": [
+              "stdio.csv",
+              "stdio.docx",
+              "stdio.json",
+              "stdio.pdf",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "id": "computation.norm.vdi3805",
             "importFormats": [],
-            "importStdioKinds": [],
+            "importStdioKinds": [
+              "stdio.csv",
+              "stdio.json",
+              "stdio.tsv",
+              "stdio.xlsx"
+            ],
             "label": {
               "native": {
                 "de": "VDI 3805",
@@ -56156,51 +55395,6 @@
               {
                 "args": [],
                 "iconId": "circle",
-                "id": "norm.shortcut.search-catalogue",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  },
-                  "reuse": {
-                    "de": "Katalog durchsuchen",
-                    "en": "Search catalogue"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
                 "id": "norm.shortcut.next-check",
                 "inPalette": true,
                 "kind": "view",
@@ -56392,51 +55586,6 @@
                   "reuse": {
                     "de": "Szene als Liste umschalten",
                     "en": "Toggle scene as list"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.shortcut.help",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
-                  },
-                  "reuse": {
-                    "de": "Tastaturhilfe anzeigen",
-                    "en": "Show keyboard help"
                   }
                 },
                 "semantics": {
@@ -57382,51 +56531,6 @@
                   "reuse": {
                     "de": "Vorheriger Griff desselben Bauteils",
                     "en": "Previous handle of the same entity"
-                  }
-                },
-                "semantics": {
-                  "effects": {
-                    "destructive": false,
-                    "external": false,
-                    "reads": [
-                      "config:{self}"
-                    ],
-                    "reversible": false
-                  },
-                  "execution": {
-                    "cancellable": false,
-                    "class": "interactive",
-                    "expectedRevision": false,
-                    "idempotency": "none",
-                    "interactiveJob": "migrated",
-                    "preview": "none",
-                    "undo": {
-                      "kind": "none"
-                    }
-                  },
-                  "policy": {
-                    "approval": "never",
-                    "scopes": [
-                      "artifacts.read",
-                      "shell.observe"
-                    ]
-                  }
-                }
-              },
-              {
-                "args": [],
-                "iconId": "circle",
-                "id": "norm.handle.enter.normal",
-                "inPalette": true,
-                "kind": "view",
-                "label": {
-                  "native": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
-                  },
-                  "reuse": {
-                    "de": "Wertfeld des Griffs öffnen oder eingegebenen Wert übernehmen",
-                    "en": "Open the value field of the handle, or apply the typed value"
                   }
                 },
                 "semantics": {
@@ -61105,7 +60209,7 @@
         }
       },
       {
-        "artifactJson": "semio norm.iso16757.dsl v1\nexchange-process=determineProduct catalogue=id=cat.mfg-demo metadata=edition-profile=fullPublished names=short-name=Demo preferred=locale=en text=\"Demo HVAC catalogue\"\nalternatives [locale:TEXT text:TEXT] {\n  de \"Demo TGA-Katalog\"\n}\nlifecycle=revision=\"1\" status=published manufacturer=id=mfg-demo names=preferred=locale=en text=\"Demo Manufacturer\"\nalternatives [locale:TEXT text:TEXT] {\n  de \"Demo Hersteller\"\n}\ndictionary=id=hvac-dict version=\"2025-01\" accessories={\n}\ncompositions={\n}\nextensions=fields={\n}\nproduct-groups [id:TEXT names:REC dictionary-subject-id:TEXT] {\n  group-valves {preferred=locale=en text=Valves\n  alternatives [locale:TEXT text:TEXT] {\n    de Ventile\n  }\n  } subject-valve\n}\nproduct-classes [id:TEXT group-id:TEXT parent-id:TEXT names:REC required-property-ids:LIST optional-property-ids:LIST] {\n  class-valve group-valves _ {preferred=locale=en text=\"Control valve\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Regelventil\n  }\n  } [ prop-dn ] [ ]\n}\nproduct-series [id:TEXT class-id:TEXT names:REC shared-property-values:MAP geometry-id:TEXT] {\n  series-cv class-valve {preferred=locale=en text=\"CV series\"\n  alternatives [locale:TEXT text:TEXT] {\n    de CV-Serie\n  }\n  } {\n  }\n  geom-valve-50\n}\nproducts [id:TEXT series-id:TEXT names:REC parameter-domains:LIST variants:LIST static-properties:LIST] {\n  product-cv series-cv {preferred=locale=en text=CV-50\n  alternatives [locale:TEXT text:TEXT] {\n    de CV-50\n  }\n  } [ { parameter-id=dn allowed-values=[ {\n    kind=\"decimal\" value=50.0\n  }\n  ] default-value={\n    kind=\"decimal\" value=50.0\n  }\n  } ] [ { id=variant-50 article-number=CV-50 geometry-id=geom-valve-50 parameter-values={\n    dn={\n      kind=\"decimal\" value=50.0\n    }\n  }\n  property-values=[ { definition-id=prop-dn value={\n    kind=\"decimal\" value=50.0\n  }\n  } ] } ] [ ]\n}\nproduct-indexes [id:TEXT product-id:TEXT variant-id:TEXT search-tags:LIST] {\n  index-cv50 product-cv variant-50 [ CV-50 product-cv dn50 ]\n}\nproperty-definitions [id:TEXT names:REC data-type:TEXT unit:REC cardinality:REC kind:ENUM dictionary-property-id:TEXT] {\n  prop-dn {preferred=locale=en text=\"Nominal diameter\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Nennweite\n  }\n  } decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} {min=1 max=1} static prop-dn\n}\ndescriptive-objects [id:TEXT media-type:TEXT uri:TEXT language:TEXT checksum:TEXT] {\n}\ndictionary=reference=id=hvac-dict version=\"2025-01\"\nsubjects [id:TEXT kind:ENUM names:REC definition:REC parent-id:TEXT] {\n  subject-valve productClass {short-name=Valve preferred=locale=en text=\"Control valve\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Regelventil\n    fr \"Vanne de régulation\"\n  }\n  } {locale=en text=\"Flow control valve\"} _\n}\nrelationships [id:TEXT kind:ENUM source-id:TEXT target-id:TEXT cardinality:REC] {\n}\nproperties [id:TEXT names:REC kind:ENUM data-type:TEXT unit:REC applicable-subject-ids:LIST value-constraints:LIST] {\n  prop-dn {preferred=locale=en text=\"Nominal diameter\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Nennweite\n  }\n  } static decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} [ subject-valve ] [ { min=15 max=300 allowed-values=[ ] } ]\n}\ncontrolled-lists [id:TEXT values:LIST context-subject-ids:LIST] {\n  dn-list [ \"50\" \"80\" \"100\" ] [ subject-valve ]\n}\nmeta-subjects [id:TEXT kind:ENUM names:REC definition:REC parent-id:TEXT] {\n}\ngeometry=objects={\n  geom-valve-50={ id=geom-valve-50\n    shape {\n      primitive kind=box parameters={\n        depth=0.1 height=0.2 width=0.15\n      }\n    }\n    symbolic {\n    }\n    spaces=[ { id=installation kind=installation bounds=min=-0.05,-0.05,-0.05 max=0.2,0.25,0.15 } ] surfaces=[ ] ports=[ { id=port-in medium=water position=0,0.1,0.05 direction=1,0,0 port-type=inlet } ] parameter-bindings={\n      width=prop-dn\n    }\n  }\n}\nprimitive-registry [id:TEXT parameters:LIST] {\n  box [ width height depth ]\n  cylinder [ radius height ]\n  sphere [ radius ]\n}\nselection=class-id=class-valve series-id=series-cv constraints=[ { id=constraint-dn property-id=prop-dn operator=equal value={\n  kind=\"decimal\" value=50.0\n}\n} ] part-number-rule={\n  functionId=\"partno\" kind=\"script\" source=\"dn * 10 + 50\"\n}\npart-number-inputs={\n  dn={\n    kind=\"decimal\" value=50.0\n  }\n}\nscript-limits=max-steps=10000 max-recursion=64 timeout-ms=50\n",
+        "artifactJson": "semio norm.iso16757.dsl v1\nexchange-process=determineProduct catalogue=id=cat.mfg-demo metadata=edition-profile=fullPublished names=short-name=Demo preferred=locale=en text=\"Demo HVAC catalogue\"\nalternatives [locale:TEXT text:TEXT] {\n  de \"Demo TGA-Katalog\"\n}\nlifecycle=revision=\"1\" status=published manufacturer=id=mfg-demo names=preferred=locale=en text=\"Demo Manufacturer\"\nalternatives [locale:TEXT text:TEXT] {\n  de \"Demo Hersteller\"\n}\ndictionary=id=hvac-dict version=\"2025-01\" accessories={\n}\ncompositions={\n}\nextensions=fields={\n}\nproduct-groups [id:TEXT names:REC dictionary-subject-id:TEXT] {\n  group-valves {preferred=locale=en text=Valves\n  alternatives [locale:TEXT text:TEXT] {\n    de Ventile\n  }\n  } subject-valve\n}\nproduct-classes [id:TEXT group-id:TEXT parent-id:TEXT names:REC required-property-ids:LIST optional-property-ids:LIST] {\n  class-valve group-valves _ {preferred=locale=en text=\"Control valve\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Regelventil\n  }\n  } [ prop-dn ] [ ]\n}\nproduct-series [id:TEXT class-id:TEXT names:REC shared-property-values:MAP geometry-id:TEXT] {\n  series-cv class-valve {preferred=locale=en text=\"CV series\"\n  alternatives [locale:TEXT text:TEXT] {\n    de CV-Serie\n  }\n  } {\n  }\n  geom-valve-50\n}\nproducts [id:TEXT series-id:TEXT names:REC parameter-domains:LIST variants:LIST static-properties:LIST] {\n  product-cv series-cv {preferred=locale=en text=CV-50\n  alternatives [locale:TEXT text:TEXT] {\n    de CV-50\n  }\n  } [ { parameter-id=dn allowed-values=[ {\n    kind=\"decimal\" value=50.0\n  }\n  ] default-value={\n    kind=\"decimal\" value=50.0\n  }\n  } ] [ { id=variant-50 article-number=CV-50 geometry-id=geom-valve-50 parameter-values={\n    dn={\n      kind=\"decimal\" value=50.0\n    }\n  }\n  property-values=[ { definition-id=prop-dn value={\n    kind=\"decimal\" value=50.0\n  }\n  } { definition-id=prop-width value={\n    kind=\"decimal\" value=150.0\n  }\n  } ] } ] [ ]\n}\nproduct-indexes [id:TEXT product-id:TEXT variant-id:TEXT search-tags:LIST] {\n  index-cv50 product-cv variant-50 [ CV-50 product-cv dn50 ]\n}\nproperty-definitions [id:TEXT names:REC data-type:TEXT unit:REC cardinality:REC kind:ENUM dictionary-property-id:TEXT] {\n  prop-dn {preferred=locale=en text=\"Nominal diameter\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Nennweite\n  }\n  } decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} {min=1 max=1} static prop-dn\n  prop-width {preferred=locale=en text=Width\n  alternatives [locale:TEXT text:TEXT] {\n    de Breite\n  }\n  } decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} {min=1 max=1} static prop-width\n}\ndescriptive-objects [id:TEXT media-type:TEXT uri:TEXT language:TEXT checksum:TEXT] {\n}\ndictionary=reference=id=hvac-dict version=\"2025-01\"\nsubjects [id:TEXT kind:ENUM names:REC definition:REC parent-id:TEXT] {\n  subject-valve productClass {short-name=Valve preferred=locale=en text=\"Control valve\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Regelventil\n    fr \"Vanne de régulation\"\n  }\n  } {locale=en text=\"Flow control valve\"} _\n}\nrelationships [id:TEXT kind:ENUM source-id:TEXT target-id:TEXT cardinality:REC] {\n}\nproperties [id:TEXT names:REC kind:ENUM data-type:TEXT unit:REC applicable-subject-ids:LIST value-constraints:LIST] {\n  prop-dn {preferred=locale=en text=\"Nominal diameter\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Nennweite\n  }\n  } static decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} [ subject-valve ] [ { min=15 max=300 allowed-values=[ ] } ]\n  prop-width {preferred=locale=en text=Width\n  alternatives [locale:TEXT text:TEXT] {\n    de Breite\n  }\n  } static decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} [ subject-valve ] [ ]\n}\ncontrolled-lists [id:TEXT values:LIST context-subject-ids:LIST] {\n  dn-list [ \"50\" \"80\" \"100\" ] [ subject-valve ]\n}\nmeta-subjects [id:TEXT kind:ENUM names:REC definition:REC parent-id:TEXT] {\n}\ngeometry=objects={\n  geom-valve-50={ id=geom-valve-50\n    shape {\n      primitive kind=box parameters={\n        depth=0.1 height=0.2 width=0.15\n      }\n    }\n    symbolic {\n    }\n    spaces=[ { id=installation kind=installation bounds=min=-0.05,-0.05,-0.05 max=0.2,0.25,0.15 } ] surfaces=[ ] ports=[ { id=port-in medium=water position=0,0.1,0.05 direction=1,0,0 port-type=inlet } ] parameter-bindings={\n      width=prop-width\n    }\n  }\n}\nprimitive-registry [id:TEXT parameters:LIST] {\n  box [ width height depth ]\n  cylinder [ radius height ]\n  sphere [ radius ]\n}\nselection=class-id=class-valve series-id=series-cv constraints=[ { id=constraint-dn property-id=prop-dn operator=equal value={\n  kind=\"decimal\" value=50.0\n}\n} ] part-number-rule={\n  functionId=\"partno\" kind=\"script\" source=\"dn * 10 + 50\"\n}\npart-number-inputs={\n  dn={\n    kind=\"decimal\" value=50.0\n  }\n}\nscript-limits=max-steps=10000 max-recursion=64 timeout-ms=50\n",
         "dialect": {
           "artifactKind": "s.norm.iso16757",
           "standard": "1",
@@ -61125,7 +60229,7 @@
         }
       },
       {
-        "artifactJson": "semio norm.iso16757.dsl v1\nexchange-process=integrateIntoSystem catalogue=id=cat.mfg-demo metadata=edition-profile=fullPublished names=short-name=Demo preferred=locale=en text=\"Demo HVAC catalogue\"\nalternatives [locale:TEXT text:TEXT] {\n  de \"Demo TGA-Katalog\"\n}\nlifecycle=revision=\"1\" status=published manufacturer=id=mfg-demo names=preferred=locale=en text=\"Demo Manufacturer\"\nalternatives [locale:TEXT text:TEXT] {\n  de \"Demo Hersteller\"\n}\ndictionary=id=hvac-dict version=\"2025-01\" accessories={\n}\ncompositions={\n  product-cv=[ { component-product-id=product-cv quantity=1 } ]\n}\nextensions=fields={\n}\nproduct-groups [id:TEXT names:REC dictionary-subject-id:TEXT] {\n  group-valves {preferred=locale=en text=Valves\n  alternatives [locale:TEXT text:TEXT] {\n    de Ventile\n  }\n  } subject-valve\n}\nproduct-classes [id:TEXT group-id:TEXT parent-id:TEXT names:REC required-property-ids:LIST optional-property-ids:LIST] {\n  class-valve group-valves _ {preferred=locale=en text=\"Control valve\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Regelventil\n  }\n  } [ prop-dn ] [ ]\n}\nproduct-series [id:TEXT class-id:TEXT names:REC shared-property-values:MAP geometry-id:TEXT] {\n  series-cv class-valve {preferred=locale=en text=\"CV series\"\n  alternatives [locale:TEXT text:TEXT] {\n    de CV-Serie\n  }\n  } {\n  }\n  geom-valve-50\n}\nproducts [id:TEXT series-id:TEXT names:REC parameter-domains:LIST variants:LIST static-properties:LIST] {\n  product-cv series-cv {preferred=locale=en text=CV-50\n  alternatives [locale:TEXT text:TEXT] {\n    fr CV-50\n  }\n  } [ { parameter-id=dn allowed-values=[ {\n    kind=\"decimal\" value=50.0\n  }\n  ] default-value={\n    kind=\"decimal\" value=50.0\n  }\n  } ] [ { id=variant-50 article-number=CV-50 geometry-id=geom.missing parameter-values={\n    dn={\n      kind=\"decimal\" value=999.0\n    }\n  }\n  property-values=[ { definition-id=prop-dn value={\n    kind=\"decimal\" value=50.0\n  }\n  } ] } ] [ ]\n}\nproduct-indexes [id:TEXT product-id:TEXT variant-id:TEXT search-tags:LIST] {\n  index-cv50 product-cv variant-50 [ CV-50 product-cv dn50 ]\n  index-cv50-dup product-cv variant-50 [ dup ]\n}\nproperty-definitions [id:TEXT names:REC data-type:TEXT unit:REC cardinality:REC kind:ENUM dictionary-property-id:TEXT] {\n  prop-dn {preferred=locale=en text=\"Nominal diameter\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Nennweite\n  }\n  } decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} {min=1 max=1} static prop-dn\n}\ndescriptive-objects [id:TEXT media-type:TEXT uri:TEXT language:TEXT checksum:TEXT] {\n}\ndictionary=reference=id=hvac-dict version=\"2025-01\"\nsubjects [id:TEXT kind:ENUM names:REC definition:REC parent-id:TEXT] {\n  subject-valve productClass {short-name=Valve preferred=locale=en text=\"Control valve\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Regelventil\n    fr \"Vanne de régulation\"\n  }\n  } {locale=en text=\"Flow control valve\"} _\n}\nrelationships [id:TEXT kind:ENUM source-id:TEXT target-id:TEXT cardinality:REC] {\n  rel-dangling hasPart subject-valve subject-missing {min=1 max=1}\n}\nproperties [id:TEXT names:REC kind:ENUM data-type:TEXT unit:REC applicable-subject-ids:LIST value-constraints:LIST] {\n  prop-dn {preferred=locale=en text=\"Nominal diameter\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Nennweite\n  }\n  } static decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} [ subject-valve ] [ { min=15 max=300 allowed-values=[ ] } ]\n}\ncontrolled-lists [id:TEXT values:LIST context-subject-ids:LIST] {\n  dn-list [ \"50\" \"80\" \"100\" ] [ subject-valve ]\n}\nmeta-subjects [id:TEXT kind:ENUM names:REC definition:REC parent-id:TEXT] {\n}\ngeometry=objects={\n  geom-valve-50={ id=geom-valve-50\n    shape {\n      primitive kind=box parameters={\n        depth=0.1 height=0.2 width=0.15\n      }\n    }\n    symbolic {\n    }\n    spaces=[ { id=installation kind=installation bounds=min=0,0,0 max=0.01,0.01,0.01 } ] surfaces=[ ] ports=[ { id=port-in medium=water position=0,0.1,0.05 direction=1,0,0 port-type=inlet } ] parameter-bindings={\n      width=prop-dn\n    }\n  }\n}\nprimitive-registry [id:TEXT parameters:LIST] {\n  box [ width height depth ]\n  cylinder [ radius height ]\n  sphere [ radius ]\n}\nselection=class-id=class-valve series-id=series-cv constraints=[ { id=constraint-dn property-id=prop-dn operator=equal value={\n  kind=\"decimal\" value=999.0\n}\n} ] part-number-rule={\n  functionId=\"partno\" kind=\"script\" source=\"dn * 10 + 50\"\n}\npart-number-inputs={\n  dn={\n    kind=\"decimal\" value=40.0\n  }\n}\nscript-limits=max-steps=0 max-recursion=0 timeout-ms=0\n",
+        "artifactJson": "semio norm.iso16757.dsl v1\nexchange-process=integrateIntoSystem catalogue=id=cat.mfg-demo metadata=edition-profile=fullPublished names=short-name=Demo preferred=locale=en text=\"Demo HVAC catalogue\"\nalternatives [locale:TEXT text:TEXT] {\n  de \"Demo TGA-Katalog\"\n}\nlifecycle=revision=\"1\" status=published manufacturer=id=mfg-demo names=preferred=locale=en text=\"Demo Manufacturer\"\nalternatives [locale:TEXT text:TEXT] {\n  de \"Demo Hersteller\"\n}\ndictionary=id=hvac-dict version=\"2025-01\" accessories={\n}\ncompositions={\n  product-cv=[ { component-product-id=product-cv quantity=1 } ]\n}\nextensions=fields={\n}\nproduct-groups [id:TEXT names:REC dictionary-subject-id:TEXT] {\n  group-valves {preferred=locale=en text=Valves\n  alternatives [locale:TEXT text:TEXT] {\n    de Ventile\n  }\n  } subject-valve\n}\nproduct-classes [id:TEXT group-id:TEXT parent-id:TEXT names:REC required-property-ids:LIST optional-property-ids:LIST] {\n  class-valve group-valves _ {preferred=locale=en text=\"Control valve\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Regelventil\n  }\n  } [ prop-dn ] [ ]\n}\nproduct-series [id:TEXT class-id:TEXT names:REC shared-property-values:MAP geometry-id:TEXT] {\n  series-cv class-valve {preferred=locale=en text=\"CV series\"\n  alternatives [locale:TEXT text:TEXT] {\n    de CV-Serie\n  }\n  } {\n  }\n  geom-valve-50\n}\nproducts [id:TEXT series-id:TEXT names:REC parameter-domains:LIST variants:LIST static-properties:LIST] {\n  product-cv series-cv {preferred=locale=en text=CV-50\n  alternatives [locale:TEXT text:TEXT] {\n    fr CV-50\n  }\n  } [ { parameter-id=dn allowed-values=[ {\n    kind=\"decimal\" value=50.0\n  }\n  ] default-value={\n    kind=\"decimal\" value=50.0\n  }\n  } ] [ { id=variant-50 article-number=CV-50 geometry-id=geom.missing parameter-values={\n    dn={\n      kind=\"decimal\" value=999.0\n    }\n  }\n  property-values=[ { definition-id=prop-dn value={\n    kind=\"decimal\" value=50.0\n  }\n  } { definition-id=prop-width value={\n    kind=\"decimal\" value=150.0\n  }\n  } ] } ] [ ]\n}\nproduct-indexes [id:TEXT product-id:TEXT variant-id:TEXT search-tags:LIST] {\n  index-cv50 product-cv variant-50 [ CV-50 product-cv dn50 ]\n  index-cv50-dup product-cv variant-50 [ dup ]\n}\nproperty-definitions [id:TEXT names:REC data-type:TEXT unit:REC cardinality:REC kind:ENUM dictionary-property-id:TEXT] {\n  prop-dn {preferred=locale=en text=\"Nominal diameter\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Nennweite\n  }\n  } decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} {min=1 max=1} static prop-dn\n  prop-width {preferred=locale=en text=Width\n  alternatives [locale:TEXT text:TEXT] {\n    de Breite\n  }\n  } decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} {min=1 max=1} static prop-width\n}\ndescriptive-objects [id:TEXT media-type:TEXT uri:TEXT language:TEXT checksum:TEXT] {\n}\ndictionary=reference=id=hvac-dict version=\"2025-01\"\nsubjects [id:TEXT kind:ENUM names:REC definition:REC parent-id:TEXT] {\n  subject-valve productClass {short-name=Valve preferred=locale=en text=\"Control valve\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Regelventil\n    fr \"Vanne de régulation\"\n  }\n  } {locale=en text=\"Flow control valve\"} _\n}\nrelationships [id:TEXT kind:ENUM source-id:TEXT target-id:TEXT cardinality:REC] {\n  rel-dangling hasPart subject-valve subject-missing {min=1 max=1}\n}\nproperties [id:TEXT names:REC kind:ENUM data-type:TEXT unit:REC applicable-subject-ids:LIST value-constraints:LIST] {\n  prop-dn {preferred=locale=en text=\"Nominal diameter\"\n  alternatives [locale:TEXT text:TEXT] {\n    de Nennweite\n  }\n  } static decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} [ subject-valve ] [ { min=15 max=300 allowed-values=[ ] } ]\n  prop-width {preferred=locale=en text=Width\n  alternatives [locale:TEXT text:TEXT] {\n    de Breite\n  }\n  } static decimal {symbol=mm si-factor=0.001 dimension=length=1 mass=0 time=0 temperature=0} [ subject-valve ] [ ]\n}\ncontrolled-lists [id:TEXT values:LIST context-subject-ids:LIST] {\n  dn-list [ \"50\" \"80\" \"100\" ] [ subject-valve ]\n}\nmeta-subjects [id:TEXT kind:ENUM names:REC definition:REC parent-id:TEXT] {\n}\ngeometry=objects={\n  geom-valve-50={ id=geom-valve-50\n    shape {\n      primitive kind=box parameters={\n        depth=0.1 height=0.2 width=0.15\n      }\n    }\n    symbolic {\n    }\n    spaces=[ { id=installation kind=installation bounds=min=0,0,0 max=0.01,0.01,0.01 } ] surfaces=[ ] ports=[ { id=port-in medium=water position=0,0.1,0.05 direction=1,0,0 port-type=inlet } ] parameter-bindings={\n      width=prop-width\n    }\n  }\n}\nprimitive-registry [id:TEXT parameters:LIST] {\n  box [ width height depth ]\n  cylinder [ radius height ]\n  sphere [ radius ]\n}\nselection=class-id=class-valve series-id=series-cv constraints=[ { id=constraint-dn property-id=prop-dn operator=equal value={\n  kind=\"decimal\" value=999.0\n}\n} ] part-number-rule={\n  functionId=\"partno\" kind=\"script\" source=\"dn * 10 + 50\"\n}\npart-number-inputs={\n  dn={\n    kind=\"decimal\" value=40.0\n  }\n}\nscript-limits=max-steps=0 max-recursion=0 timeout-ms=0\n",
         "dialect": {
           "artifactKind": "s.norm.iso16757",
           "standard": "1",
